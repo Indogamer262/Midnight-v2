@@ -1,0 +1,1689 @@
+<!DOCTYPE html> <html lang="en"><head>
+<title>Statistics - PR Case 12</title>
+<base href="../../../..">
+<meta name="pathname" content="semester-4/statistika/homeworks/case-12/statistics-pr-case-12.html">
+<meta name="description" content="Midnight - Statistics - PR Case 12">
+<meta property="og:title" content="Statistics - PR Case 12">
+<meta property="og:description" content="Midnight - Statistics - PR Case 12">
+<meta property="og:type" content="website">
+<meta property="og:url" content="semester-4/statistika/homeworks/case-12/statistics-pr-case-12.html">
+<meta property="og:image" content="semester-4/statistika/homeworks/case-12/pasted-image-20260530225351.png">
+<meta charset="UTF-8"><meta property="og:site_name" content="Midnight"><meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=1.0, maximum-scale=5.0"><script async="" id="webpage-script" src="site-lib/scripts/webpage.js" onload="this.onload=null;this.setAttribute(&quot;loaded&quot;, &quot;true&quot;)"></script><link rel="icon" href="site-lib/media/favicon.png"><link rel="preload" href="site-lib/styles/snippets.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="site-lib/styles/snippets.css"></noscript><link rel="stylesheet" href="site-lib/styles/obsidian.css"><link rel="preload" href="site-lib/styles/global-variable-styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="site-lib/styles/global-variable-styles.css"></noscript><link rel="preload" href="site-lib/styles/main-styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="site-lib/styles/main-styles.css"></noscript><style>body{--line-width:40em;--line-width-adaptive:40em;--file-line-width:40em;--sidebar-width:min(20em, 80vw);--collapse-arrow-size:11px;--tree-vertical-spacing:1.3em;--sidebar-margin:12px}:root{background-color:#202124}.sidebar{height:100%;font-size:14px;z-index:10;min-width:calc(var(--sidebar-width) + var(--divider-width-hover));max-width:calc(var(--sidebar-width) + var(--divider-width-hover));position:relative;overflow:hidden;overflow:clip;transition:min-width ease-in-out,max-width ease-in-out;transition-duration:.2s;contain:size}#left-sidebar{left:0}#right-sidebar{right:0}.sidebar.is-collapsed{min-width:0;max-width:0}.sidebar.floating{position:absolute}.sidebar .leaf-content{height:100%;min-width:calc(var(--sidebar-width) - var(--divider-width-hover));top:0;padding:var(--sidebar-margin);padding-top:4em;line-height:var(--line-height-tight);background-color:var(--background-secondary);transition:background-color,border-right,border-left,box-shadow;transition-duration:var(--color-fade-speed);transition-timing-function:ease-in-out;position:absolute;display:flex;flex-direction:column}.sidebar:not(.is-collapsed) .leaf-content{min-width:calc(max(100%,var(--sidebar-width)) - 3px);max-width:calc(max(100%,var(--sidebar-width)) - 3px)}#left-sidebar-content{left:0;border-top-right-radius:var(--radius-l);border-bottom-right-radius:var(--radius-l)}#right-sidebar-content{right:0;border-top-left-radius:var(--radius-l);border-bottom-left-radius:var(--radius-l)}.sidebar #left-sidebar-content,.sidebar #right-sidebar-content{contain:none!important;container-type:normal!important;animation:none!important}.sidebar:has(.leaf-content:empty):has(.topbar-content:empty){display:none}.sidebar-topbar{height:calc(2.3em + 2 * var(--sidebar-margin));width:var(--sidebar-width);padding:var(--sidebar-margin);z-index:1;position:fixed;display:flex;align-items:center;transition:width ease-in-out;transition-duration:inherit}.sidebar.is-collapsed .sidebar-topbar{width:calc(2.3em + var(--sidebar-margin) * 2)}.sidebar .sidebar-topbar.is-collapsed{width:0}#left-sidebar .sidebar-topbar{left:0;flex-direction:row;border-top-right-radius:var(--radius-l)}#right-sidebar .sidebar-topbar{right:0;flex-direction:row-reverse;border-top-left-radius:var(--radius-l)}#left-sidebar .topbar-content{margin-right:calc(2.3em + var(--sidebar-margin));flex-direction:row}#right-sidebar .topbar-content{margin-left:calc(2.3em + var(--sidebar-margin));flex-direction:row-reverse}.topbar-content{overflow:hidden visible;overflow:clip visible;width:100%;height:100%;display:flex;align-items:center;transition:inherit}.sidebar.is-collapsed .topbar-content{width:0;transition:inherit}.clickable-icon.sidebar-collapse-icon{background-color:transparent;color:var(--icon-color-focused);padding:2px!important;margin:0!important;height:100%!important;width:2.3em!important;margin-inline:0.14em!important;position:absolute}#left-sidebar .clickable-icon.sidebar-collapse-icon{transform:rotateY(180deg);right:var(--sidebar-margin)}#right-sidebar .clickable-icon.sidebar-collapse-icon{transform:rotateY(180deg);left:var(--sidebar-margin)}.clickable-icon.sidebar-collapse-icon svg.svg-icon{width:100%;height:100%}.feature-title{margin-left:1px;text-transform:uppercase;letter-spacing:.06em;margin-top:.75em;margin-bottom:.75em}.feature-header{display:flex;align-items:center;padding-top:0;font-size:1em;padding-left:0}body.floating-sidebars .sidebar{position:absolute}body{transition:background-color var(--color-fade-speed) ease-in-out}#navbar:not(:empty){display:flex;align-items:center;justify-content:space-between;padding:.5em 1em;width:100%}#main{display:flex;flex-direction:column;height:100%;width:100%;align-items:stretch;justify-content:center}#main-horizontal{display:flex;flex-direction:row;flex-grow:1;width:100%;align-items:stretch;justify-content:center}#center-content{flex-basis:100%;max-width:100%;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;transition:opacity .2s ease-in-out;contain:inline-size}.hide{opacity:0!important;transition:opacity .2s ease-in-out;pointer-events:none}#center-content>.obsidian-document{padding-left:2em;padding-right:1em;margin-bottom:0;width:100%;width:-webkit-fill-available;width:-moz-available;width:fill-available;transition:background-color var(--color-fade-speed) ease-in-out;border-top-right-radius:var(--window-radius,var(--radius-m));border-top-left-radius:var(--window-radius,var(--radius-m));overflow-x:hidden!important;overflow-y:auto!important;display:flex!important;flex-direction:column!important;align-items:center!important;contain:inline-size}body #center-content>.obsidian-document>.markdown-preview-sizer{padding-bottom:80vh;width:100%;max-width:var(--line-width);flex-basis:var(--line-width);transition:background-color var(--color-fade-speed) ease-in-out;contain:inline-size}#center-content>.obsidian-document>div{width:100%!important;transition:background-color var(--color-fade-speed) ease-in-out;contain:inline-size}#center-content>.obsidian-document:not([data-type=markdown]).embed{display:flex;padding:1em;height:100%;width:100%;align-items:center;justify-content:center}#center-content>.obsidian-document:not([data-type=markdown]).embed>*{max-width:100%;max-height:100%;object-fit:contain}:not(h1,h2,h3,h4,h5,h6,li):has(> :is(.math,table)){overflow-x:auto!important}#center-content>.obsidian-document:not([data-type=markdown]){overflow-x:auto;contain:content;padding:0;margin:0;height:100%}.obsidian-document[data-type=attachment]{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;width:100%}.obsidian-document[data-type=attachment]>*{outline:0;border:none;box-shadow:none}.obsidian-document[data-type=attachment] :is(img){max-width:90%;max-height:90%;object-fit:contain}.obsidian-document[data-type=attachment]>:is(audio){width:100%;max-width:min(90%,var(--line-width))}.obsidian-document[data-type=attachment]>:is(embed,iframe,video){width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain}.canvas-wrapper>:is(.header,.footer){z-index:100;position:absolute;display:flex;justify-content:center;flex-direction:column;width:100%;align-items:center}.scroll-highlight{position:absolute;width:100%;height:100%;pointer-events:none;z-index:1000;background-color:hsla(var(--color-accent-hsl),.25);opacity:0;padding:1em;inset:50%;translate:-50% -50%;border-radius:var(--radius-s)}</style><script defer="">async function loadIncludes(){let e=document.querySelectorAll("link[itemprop='include']");for(const t of e){let e=t.getAttribute("href");try{let o="";if(e.startsWith("https:")||e.startsWith("http:")||"file:"!=window.location.protocol){const n=await fetch(e);if(!n.ok){console.log("Could not include file: "+e),t?.remove();continue}o=await n.text()}else{const t=document.getElementById(btoa(encodeURI(e)));if(t){const e=JSON.parse(decodeURI(atob(t.getAttribute("value")??"")));o=e?.data??""}}let n=document.createRange().createContextualFragment(o);t.before(n),t.remove(),console.log("Included text: "+o),console.log("Included file: "+e)}catch(o){t?.remove(),console.log("Could not include file: "+e,o);continue}}}document.addEventListener("DOMContentLoaded",(()=>{loadIncludes()}));let isFileProtocol="file:"==location.protocol;function waitLoadScripts(e,t){let o=e.map((e=>document.getElementById(e+"-script")));!function e(n){let l=o[n],c=n+1;l?(l&&"true"!=l.getAttribute("loaded")||n<o.length&&e(c),n<o.length&&l.addEventListener("load",(()=>e(c)))):n<o.length?e(c):t()}(0)}</script></head><body class="publish css-settings-manager styled-scrollbars show-inline-title show-ribbon is-focused"><script defer="">let theme=localStorage.getItem("theme")||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");"dark"==theme?(document.body.classList.add("theme-dark"),document.body.classList.remove("theme-light")):(document.body.classList.add("theme-light"),document.body.classList.remove("theme-dark")),window.innerWidth<480?document.body.classList.add("is-phone"):window.innerWidth<768?document.body.classList.add("is-tablet"):window.innerWidth<1024?document.body.classList.add("is-small-screen"):document.body.classList.add("is-large-screen")</script><div class="parsed-feature-container" style="display: contents;"><link itemprop="include" href="site-lib/html/custom-head-content-content.html"></div><div id="main"><div id="navbar"></div><div id="main-horizontal"><div id="left-content" class="leaf" style="--sidebar-width: var(--sidebar-width-left);"></div><div id="center-content" class="leaf"><div class="obsidian-document markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties" data-type="markdown"><style id="MJX-CHTML-styles">mjx-c.mjx-c221A.TEX-S2::before{padding:1.15em 1.02em .65em 0;content:"√"}mjx-c.mjx-cB0::before{padding:.715em .5em 0 0;content:"°"}mjx-c.mjx-c25::before{padding:.75em .833em .056em 0;content:"%"}mjx-c.mjx-c1D467.TEX-I::before{padding:.442em .465em .011em 0;content:"z"}mjx-c.mjx-c3C::before{padding:.54em .778em .04em 0;content:"<"}mjx-c.mjx-c67::before{padding:.453em .5em .206em 0;content:"g"}mjx-c.mjx-c57::before{padding:.683em 1.028em .022em 0;content:"W"}mjx-c.mjx-c1D445.TEX-I::before{padding:.683em .759em .021em 0;content:"R"}mjx-munderover{display:inline-block;text-align:left}mjx-munderover:not([limits=false]){padding-top:.1em}mjx-munderover:not([limits=false])>*{display:block}mjx-msubsup{display:inline-block;text-align:left}mjx-script{display:inline-block;padding-right:.05em;padding-left:.033em}mjx-script>mjx-spacer{display:block}mjx-c.mjx-c2211.TEX-S2::before{padding:.95em 1.444em .45em 0;content:"∑"}mjx-c.mjx-c1D45D.TEX-I::before{padding:.442em .503em .194em 0;content:"p"}mjx-c.mjx-c22C5::before{padding:.31em .278em 0 0;content:"⋅"}mjx-c.mjx-c2208::before{padding:.54em .667em .04em 0;content:"∈"}mjx-c.mjx-c7B::before{padding:.75em .5em .25em 0;content:"{"}mjx-c.mjx-c7D::before{padding:.75em .5em .25em 0;content:"}"}mjx-c.mjx-c1D464.TEX-I::before{padding:.443em .716em .011em 0;content:"w"}mjx-c.mjx-c52::before{padding:.683em .736em .022em 0;content:"R"}mjx-c.mjx-c69::before{padding:.669em .278em 0 0;content:"i"}mjx-c.mjx-c6F::before{padding:.448em .5em .01em 0;content:"o"}mjx-c.mjx-c1D442.TEX-I::before{padding:.704em .763em .022em 0;content:"O"}mjx-c.mjx-c63::before{padding:.448em .444em .011em 0;content:"c"}mjx-c.mjx-c75::before{padding:.442em .556em .011em 0;content:"u"}mjx-c.mjx-c50::before{padding:.683em .681em 0 0;content:"P"}mjx-c.mjx-c66::before{padding:.705em .372em 0 0;content:"f"}mjx-c.mjx-c55::before{padding:.683em .75em .022em 0;content:"U"}mjx-c.mjx-c70::before{padding:.442em .556em .194em 0;content:"p"}mjx-c.mjx-c42::before{padding:.683em .708em 0 0;content:"B"}mjx-c.mjx-c62::before{padding:.694em .556em .011em 0;content:"b"}mjx-c.mjx-c73::before{padding:.448em .394em .011em 0;content:"s"}mjx-c.mjx-c2265::before{padding:.636em .778em .138em 0;content:"≥"}mjx-c.mjx-c221E::before{padding:.442em 1em .011em 0;content:"∞"}mjx-c.mjx-c1D43F.TEX-I::before{padding:.683em .681em 0 0;content:"L"}mjx-c.mjx-c5B::before{padding:.75em .278em .25em 0;content:"["}mjx-c.mjx-c34::before{padding:.677em .5em 0 0;content:"4"}mjx-c.mjx-c5D::before{padding:.75em .278em .25em 0;content:"]"}mjx-c.mjx-c1D447.TEX-I::before{padding:.677em .704em 0 0;content:"T"}mjx-c.mjx-c2019::before{padding:.694em .278em 0 0;content:"’"}mjx-c.mjx-c74::before{padding:.615em .389em .01em 0;content:"t"}mjx-c.mjx-c68::before{padding:.694em .556em 0 0;content:"h"}mjx-c.mjx-c37::before{padding:.676em .5em .022em 0;content:"7"}mjx-c.mjx-c2192::before{padding:.511em 1em .011em 0;content:"→"}mjx-c.mjx-c1D45A.TEX-I::before{padding:.442em .878em .011em 0;content:"m"}mjx-c.mjx-c3E::before{padding:.54em .778em .04em 0;content:">"}mjx-c.mjx-c1D439.TEX-I::before{padding:.68em .749em 0 0;content:"F"}mjx-c.mjx-c78::before{padding:.431em .528em 0 0;content:"x"}mjx-c.mjx-c1D457.TEX-I::before{padding:.661em .412em .204em 0;content:"j"}mjx-c.mjx-c77::before{padding:.431em .722em .011em 0;content:"w"}mjx-mtable{display:inline-block;text-align:center;vertical-align:.25em;position:relative;box-sizing:border-box;border-spacing:0px;border-collapse:collapse}mjx-mstyle[size="s"] mjx-mtable{vertical-align:.354em}mjx-labels{position:absolute;left:0;top:0}mjx-table{display:inline-block;vertical-align:-.5ex;box-sizing:border-box}mjx-table>mjx-itable{vertical-align:middle;text-align:left;box-sizing:border-box}mjx-labels>mjx-itable{position:absolute;top:0}mjx-mtable[justify=left]{text-align:left}mjx-mtable[justify=right]{text-align:right}mjx-mtable[justify=left][side=left]{padding-right:0!important}mjx-mtable[justify=left][side=right]{padding-left:0!important}mjx-mtable[justify=right][side=left]{padding-right:0!important}mjx-mtable[justify=right][side=right]{padding-left:0!important}mjx-mtable[align]{vertical-align:baseline}mjx-mtable[align=top]>mjx-table{vertical-align:top}mjx-mtable[align=bottom]>mjx-table{vertical-align:bottom}mjx-mtable[side=right] mjx-labels{min-width:100%}mjx-mtr{display:table-row;text-align:left}mjx-mtr[rowalign=top]>mjx-mtd{vertical-align:top}mjx-mtr[rowalign=center]>mjx-mtd{vertical-align:middle}mjx-mtr[rowalign=bottom]>mjx-mtd{vertical-align:bottom}mjx-mtr[rowalign=baseline]>mjx-mtd{vertical-align:baseline}mjx-mtr[rowalign=axis]>mjx-mtd{vertical-align:.25em}mjx-mtd{display:table-cell;text-align:center;padding:.215em .4em}mjx-mtd:first-child{padding-left:0}mjx-mtd:last-child{padding-right:0}mjx-mtable>*>mjx-itable>:first-child>mjx-mtd{padding-top:0}mjx-mtable>*>mjx-itable>:last-child>mjx-mtd{padding-bottom:0}mjx-tstrut{display:inline-block;height:1em;vertical-align:-.25em}mjx-labels[align=left]>mjx-mtr>mjx-mtd{text-align:left}mjx-labels[align=right]>mjx-mtr>mjx-mtd{text-align:right}mjx-mtd[extra]{padding:0}mjx-mtd[rowalign=top]{vertical-align:top}mjx-mtd[rowalign=center]{vertical-align:middle}mjx-mtd[rowalign=bottom]{vertical-align:bottom}mjx-mtd[rowalign=baseline]{vertical-align:baseline}mjx-mtd[rowalign=axis]{vertical-align:.25em}mjx-mtext{display:inline-block;text-align:left}mjx-c.mjx-c1D452.TEX-I::before{padding:.442em .466em .011em 0;content:"e"}mjx-c.mjx-c1D70B.TEX-I::before{padding:.431em .57em .011em 0;content:"π"}mjx-c.mjx-c5E::before{padding:.694em .5em 0 0;content:"^"}mjx-c.mjx-c1D44B.TEX-I::before{padding:.683em .852em 0 0;content:"X"}mjx-c.mjx-c1D44C.TEX-I::before{padding:.683em .763em 0 0;content:"Y"}mjx-c.mjx-c1D434.TEX-I::before{padding:.716em .75em 0 0;content:"A"}mjx-c.mjx-c1D435.TEX-I::before{padding:.683em .759em 0 0;content:"B"}mjx-c.mjx-cA0::before{padding:0 .25em 0 0;content:" "}mjx-c.mjx-c1D436.TEX-I::before{padding:.705em .76em .022em 0;content:"C"}mjx-c.mjx-c1D437.TEX-I::before{padding:.683em .828em 0 0;content:"D"}mjx-c.mjx-c6B::before{padding:.694em .528em 0 0;content:"k"}mjx-c.mjx-c61::before{padding:.448em .5em .011em 0;content:"a"}mjx-c.mjx-c72::before{padding:.442em .392em 0 0;content:"r"}mjx-c.mjx-c65::before{padding:.448em .444em .011em 0;content:"e"}mjx-c.mjx-c6E::before{padding:.442em .556em 0 0;content:"n"}mjx-c.mjx-c3A::before{padding:.43em .278em 0 0;content:":"}mjx-c.mjx-c6D::before{padding:.442em .833em 0 0;content:"m"}mjx-c.mjx-c64::before{padding:.694em .556em .011em 0;content:"d"}mjx-c.mjx-c33::before{padding:.665em .5em .022em 0;content:"3"}mjx-c.mjx-c36::before{padding:.666em .5em .022em 0;content:"6"}mjx-c.mjx-c1D466.TEX-I::before{padding:.442em .49em .205em 0;content:"y"}mjx-c.mjx-c1D6FD.TEX-I::before{padding:.705em .566em .194em 0;content:"β"}mjx-c.mjx-c2B::before{padding:.583em .778em .082em 0;content:"+"}mjx-c.mjx-c1D45F.TEX-I::before{padding:.442em .451em .011em 0;content:"r"}mjx-c.mjx-c1D43B.TEX-I::before{padding:.683em .888em 0 0;content:"H"}mjx-c.mjx-c1D44E.TEX-I::before{padding:.441em .529em .01em 0;content:"a"}mjx-mover{display:inline-block;text-align:left}mjx-mover:not([limits=false]){padding-top:.1em}mjx-mover:not([limits=false])>*{display:block;text-align:left}mjx-mfrac{display:inline-block;text-align:left}mjx-frac{display:inline-block;vertical-align:.17em;padding:0 .22em}mjx-frac[type="d"]{vertical-align:.04em}mjx-frac[delims]{padding:0 .1em}mjx-frac[atop]{padding:0 .12em}mjx-frac[atop][delims]{padding:0}mjx-dtable{display:inline-table;width:100%}mjx-dtable>*{font-size:2000%}mjx-dbox{display:block;font-size:5%}mjx-num{display:block;text-align:center}mjx-den{display:block;text-align:center}mjx-mfrac[bevelled]>mjx-num{display:inline-block}mjx-mfrac[bevelled]>mjx-den{display:inline-block}mjx-den[align=right],mjx-num[align=right]{text-align:right}mjx-den[align=left],mjx-num[align=left]{text-align:left}mjx-nstrut{display:inline-block;height:.054em;width:0;vertical-align:-.054em}mjx-nstrut[type="d"]{height:.217em;vertical-align:-.217em}mjx-dstrut{display:inline-block;height:.505em;width:0}mjx-dstrut[type="d"]{height:.726em}mjx-line{display:block;box-sizing:border-box;min-height:1px;height:.06em;border-top:.06em solid;margin:.06em -.1em;overflow:hidden}mjx-line[type="d"]{margin:.18em -.1em}mjx-mrow{display:inline-block;text-align:left}mjx-msqrt{display:inline-block;text-align:left}mjx-root{display:inline-block;white-space:nowrap}mjx-surd{display:inline-block;vertical-align:top}mjx-sqrt{display:inline-block;padding-top:.07em}mjx-sqrt>mjx-box{border-top:.07em solid}mjx-sqrt.mjx-tall>mjx-box{padding-left:.3em;margin-left:-.3em}mjx-msup{display:inline-block;text-align:left}mjx-c.mjx-cAF::before{padding:.59em .5em 0 0;content:"¯"}mjx-c.mjx-c1D465.TEX-I::before{padding:.442em .572em .011em 0;content:"x"}mjx-c.mjx-c1D707.TEX-I::before{padding:.442em .603em .216em 0;content:"μ"}mjx-c.mjx-c1D44D.TEX-I::before{padding:.683em .723em 0 0;content:"Z"}mjx-c.mjx-c3D::before{padding:.583em .778em .082em 0;content:"="}mjx-c.mjx-c2212::before{padding:.583em .778em .082em 0;content:"−"}mjx-c.mjx-c1D70E.TEX-I::before{padding:.431em .571em .011em 0;content:"σ"}mjx-c.mjx-c2F::before{padding:.75em .5em .25em 0;content:"/"}mjx-c.mjx-c221A::before{padding:.8em .853em .2em 0;content:"√"}mjx-c.mjx-c1D45B.TEX-I::before{padding:.442em .6em .011em 0;content:"n"}mjx-c.mjx-c1D460.TEX-I::before{padding:.442em .469em .01em 0;content:"s"}mjx-c.mjx-c2211.TEX-S1::before{padding:.75em 1.056em .25em 0;content:"∑"}mjx-c.mjx-c28::before{padding:.75em .389em .25em 0;content:"("}mjx-c.mjx-c29::before{padding:.75em .389em .25em 0;content:")"}mjx-c.mjx-c31::before{padding:.666em .5em 0 0;content:"1"}mjx-c.mjx-c221A.TEX-S1::before{padding:.85em 1.02em .35em 0;content:"√"}mjx-c.mjx-c1D6FC.TEX-I::before{padding:.442em .64em .011em 0;content:"α"}mjx-c.mjx-cD7::before{padding:.491em .778em 0 0;content:"×"}mjx-c.mjx-c1D44A.TEX-I::before{padding:.683em 1.048em .022em 0;content:"W"}mjx-c.mjx-c1D461.TEX-I::before{padding:.626em .361em .011em 0;content:"t"}mjx-c.mjx-c30::before{padding:.666em .5em .022em 0;content:"0"}mjx-c.mjx-c2E::before{padding:.12em .278em 0 0;content:"."}mjx-c.mjx-c35::before{padding:.666em .5em .022em 0;content:"5"}mjx-c.mjx-c38::before{padding:.666em .5em .022em 0;content:"8"}mjx-c.mjx-c39::before{padding:.666em .5em .022em 0;content:"9"}mjx-mi{display:inline-block;text-align:left}mjx-msub{display:inline-block;text-align:left}mjx-mn{display:inline-block;text-align:left}mjx-texatom{display:inline-block;text-align:left}mjx-c.mjx-c2264::before{padding:.636em .778em .138em 0;content:"≤"}mjx-c.mjx-c1D459.TEX-I::before{padding:.694em .298em .011em 0;content:"l"}mjx-c.mjx-c1D45C.TEX-I::before{padding:.441em .485em .011em 0;content:"o"}mjx-c.mjx-c1D454.TEX-I::before{padding:.442em .477em .205em 0;content:"g"}mjx-c.mjx-c32::before{padding:.666em .5em 0 0;content:"2"}mjx-c.mjx-c1D443.TEX-I::before{padding:.683em .751em 0 0;content:"P"}mjx-c.mjx-c1D456.TEX-I::before{padding:.661em .345em .011em 0;content:"i"}mjx-c.mjx-c2C::before{padding:.121em .278em .194em 0;content:","}mjx-c.mjx-c1D458.TEX-I::before{padding:.694em .521em .011em 0;content:"k"}mjx-container[jax=CHTML]{line-height:0}mjx-container [space="1"]{margin-left:.111em}mjx-container [space="2"]{margin-left:.167em}mjx-container [space="3"]{margin-left:.222em}mjx-container [space="4"]{margin-left:.278em}mjx-container [space="5"]{margin-left:.333em}mjx-container [rspace="1"]{margin-right:.111em}mjx-container [rspace="2"]{margin-right:.167em}mjx-container [rspace="3"]{margin-right:.222em}mjx-container [rspace="4"]{margin-right:.278em}mjx-container [rspace="5"]{margin-right:.333em}mjx-container [size="s"]{font-size:70.7%}mjx-container [size=ss]{font-size:50%}mjx-container [size=Tn]{font-size:60%}mjx-container [size=sm]{font-size:85%}mjx-container [size=lg]{font-size:120%}mjx-container [size=Lg]{font-size:144%}mjx-container [size=LG]{font-size:173%}mjx-container [size=hg]{font-size:207%}mjx-container [size=HG]{font-size:249%}mjx-container [width=full]{width:100%}mjx-box{display:inline-block}mjx-block{display:block}mjx-itable{display:inline-table}mjx-row{display:table-row}mjx-row>*{display:table-cell}mjx-mtext{display:inline-block}mjx-mstyle{display:inline-block}mjx-merror{display:inline-block;color:red;background-color:#ff0}mjx-mphantom{visibility:hidden}mjx-assistive-mml{top:0;left:0;clip:rect(1px,1px,1px,1px);user-select:none;position:absolute!important;padding:1px 0 0!important;border:0!important;display:block!important;width:auto!important;overflow:hidden!important}mjx-assistive-mml[display=block]{width:100%!important}mjx-math{display:inline-block;text-align:left;line-height:0;text-indent:0;font-style:normal;font-weight:400;font-size:100%;font-size-adjust:none;letter-spacing:normal;border-collapse:collapse;overflow-wrap:normal;word-spacing:normal;white-space:nowrap;direction:ltr;padding:1px 0}mjx-container[jax=CHTML][display=true]{display:block;text-align:center;margin:1em 0}mjx-container[jax=CHTML][display=true][width=full]{display:flex}mjx-container[jax=CHTML][display=true] mjx-math{padding:0}mjx-container[jax=CHTML][justify=left]{text-align:left}mjx-container[jax=CHTML][justify=right]{text-align:right}mjx-mo{display:inline-block;text-align:left}mjx-stretchy-h{display:inline-table;width:100%}mjx-stretchy-h>*{display:table-cell;width:0}mjx-stretchy-h>*>mjx-c{display:inline-block;transform:scaleX(1)}mjx-stretchy-h>*>mjx-c::before{display:inline-block;width:initial}mjx-stretchy-h>mjx-ext{overflow:clip visible;width:100%}mjx-stretchy-h>mjx-ext>mjx-c::before{transform:scaleX(500)}mjx-stretchy-h>mjx-ext>mjx-c{width:0}mjx-stretchy-h>mjx-beg>mjx-c{margin-right:-.1em}mjx-stretchy-h>mjx-end>mjx-c{margin-left:-.1em}mjx-stretchy-v{display:inline-block}mjx-stretchy-v>*{display:block}mjx-stretchy-v>mjx-beg{height:0}mjx-stretchy-v>mjx-end>mjx-c{display:block}mjx-stretchy-v>*>mjx-c{transform:scaleY(1);transform-origin:left center;overflow:hidden}mjx-stretchy-v>mjx-ext{display:block;height:100%;box-sizing:border-box;border:0 solid transparent;overflow:visible clip}mjx-stretchy-v>mjx-ext>mjx-c::before{width:initial;box-sizing:border-box}mjx-stretchy-v>mjx-ext>mjx-c{transform:scaleY(500) translateY(.075em);overflow:visible}mjx-mark{display:inline-block;height:0}mjx-c{display:inline-block}mjx-utext{display:inline-block;padding:.75em 0 .2em}mjx-c::before{display:block;width:0}.MJX-TEX{font-family:MJXZERO,MJXTEX}.TEX-B{font-family:MJXZERO,MJXTEX-B}.TEX-I{font-family:MJXZERO,MJXTEX-I}.TEX-MI{font-family:MJXZERO,MJXTEX-MI}.TEX-BI{font-family:MJXZERO,MJXTEX-BI}.TEX-S1{font-family:MJXZERO,MJXTEX-S1}.TEX-S2{font-family:MJXZERO,MJXTEX-S2}.TEX-S3{font-family:MJXZERO,MJXTEX-S3}.TEX-S4{font-family:MJXZERO,MJXTEX-S4}.TEX-A{font-family:MJXZERO,MJXTEX-A}.TEX-C{font-family:MJXZERO,MJXTEX-C}.TEX-CB{font-family:MJXZERO,MJXTEX-CB}.TEX-FR{font-family:MJXZERO,MJXTEX-FR}.TEX-FRB{font-family:MJXZERO,MJXTEX-FRB}.TEX-SS{font-family:MJXZERO,MJXTEX-SS}.TEX-SSB{font-family:MJXZERO,MJXTEX-SSB}.TEX-SSI{font-family:MJXZERO,MJXTEX-SSI}.TEX-SC{font-family:MJXZERO,MJXTEX-SC}.TEX-T{font-family:MJXZERO,MJXTEX-T}.TEX-V{font-family:MJXZERO,MJXTEX-V}.TEX-VB{font-family:MJXZERO,MJXTEX-VB}mjx-stretchy-h mjx-c,mjx-stretchy-v mjx-c{font-family:MJXZERO,MJXTEX-S1,MJXTEX-S4,MJXTEX,MJXTEX-A!important}@font-face{font-family:MJXZERO;src:url("site-lib/fonts/mathjax_zero.woff") format("woff")}@font-face{font-family:MJXTEX;src:url("site-lib/fonts/mathjax_main-regular.woff") format("woff")}@font-face{font-family:MJXTEX-B;src:url("site-lib/fonts/mathjax_main-bold.woff") format("woff")}@font-face{font-family:MJXTEX-I;src:url("site-lib/fonts/mathjax_math-italic.woff") format("woff")}@font-face{font-family:MJXTEX-MI;src:url("site-lib/fonts/mathjax_main-italic.woff") format("woff")}@font-face{font-family:MJXTEX-BI;src:url("site-lib/fonts/mathjax_math-bolditalic.woff") format("woff")}@font-face{font-family:MJXTEX-S1;src:url("site-lib/fonts/mathjax_size1-regular.woff") format("woff")}@font-face{font-family:MJXTEX-S2;src:url("site-lib/fonts/mathjax_size2-regular.woff") format("woff")}@font-face{font-family:MJXTEX-S3;src:url("site-lib/fonts/mathjax_size3-regular.woff") format("woff")}@font-face{font-family:MJXTEX-S4;src:url("site-lib/fonts/mathjax_size4-regular.woff") format("woff")}@font-face{font-family:MJXTEX-A;src:url("site-lib/fonts/mathjax_ams-regular.woff") format("woff")}@font-face{font-family:MJXTEX-C;src:url("site-lib/fonts/mathjax_calligraphic-regular.woff") format("woff")}@font-face{font-family:MJXTEX-CB;src:url("site-lib/fonts/mathjax_calligraphic-bold.woff") format("woff")}@font-face{font-family:MJXTEX-FR;src:url("site-lib/fonts/mathjax_fraktur-regular.woff") format("woff")}@font-face{font-family:MJXTEX-FRB;src:url("site-lib/fonts/mathjax_fraktur-bold.woff") format("woff")}@font-face{font-family:MJXTEX-SS;src:url("site-lib/fonts/mathjax_sansserif-regular.woff") format("woff")}@font-face{font-family:MJXTEX-SSB;src:url("site-lib/fonts/mathjax_sansserif-bold.woff") format("woff")}@font-face{font-family:MJXTEX-SSI;src:url("site-lib/fonts/mathjax_sansserif-italic.woff") format("woff")}@font-face{font-family:MJXTEX-SC;src:url("site-lib/fonts/mathjax_script-regular.woff") format("woff")}@font-face{font-family:MJXTEX-T;src:url("site-lib/fonts/mathjax_typewriter-regular.woff") format("woff")}@font-face{font-family:MJXTEX-V;src:url("site-lib/fonts/mathjax_vector-regular.woff") format("woff")}@font-face{font-family:MJXTEX-VB;src:url("site-lib/fonts/mathjax_vector-bold.woff") format("woff")}mjx-c.mjx-c2260::before{padding:.716em .778em .215em 0;content:"≠"}</style><div class="markdown-preview-sizer markdown-preview-section"><div class="header"><h1 class="page-title heading inline-title" id="Statistics_-_PR_Case_12_0">Statistics - PR Case 12</h1><div class="data-bar"></div></div><div class="markdown-preview-pusher" style="width: 1px; height: 0.1px; margin-bottom: 0px;"></div><div class="el-div"><div style="margin-top:0; display:flex; justify-content:space-between; color:red">
+	<div>
+		2472008<br>
+		Christian Anthony Hermawan
+	</div>	
+	<div>
+		PR Case 12<br>
+		Statistika (A)
+	</div>
+	<div>
+		Hal 01<br>
+		31 Mei 2026
+	</div>
+</div></div><div class="el-hr"><hr></div><div class="el-p"><p dir="auto"><span alt="Pasted image 20260530225351.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260530225351.png" class="internal-embed media-embed image-embed is-loaded" target="_self" style="width: 800px; max-width: 100%;"><img alt="Pasted image 20260530225351.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260530225351.png" target="_self" style="width: 800px; max-width: 100%;"></span></p></div><div class="el-h1"><h1 data-heading="Dasar Teori" dir="auto" class="heading" id="Dasar_Teori_0"><span class="heading-collapse-indicator collapse-indicator collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Dasar Teori</h1></div><div class="el-table" dir="auto" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="auto"><span alt="Pasted image 20260525133355 1.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260525133355-1.png" class="internal-embed media-embed image-embed is-loaded" target="_self" style="width: 480px; max-width: 100%;"><img alt="Pasted image 20260525133355 1.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260525133355-1.png" target="_self" style="width: 480px; max-width: 100%;"></span></th>
+<th dir="auto"><span alt="Pasted image 20260525220640 1.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260525220640-1.png" class="internal-embed media-embed image-embed is-loaded" target="_self" style="width: 480px; max-width: 100%;"><img alt="Pasted image 20260525220640 1.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260525220640-1.png" target="_self" style="width: 480px; max-width: 100%;"></span><br></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="ltr">2 Tipe r (correlation coefficient)</td>
+<td dir="ltr">Tipe I: antara X dan Y<br>seberapa linear hubungan X dan Y<br><br>Tipe II: antara y dan <span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom></mjx-math></mjx-container></span> (y_prediction)<br>seberapa linear hasil prediksi (<span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom></mjx-math></mjx-container></span>) dengan data kita (y)</td>
+</tr>
+</tbody>
+</table></div><div class="el-p"><p dir="auto"><br><br><br><br><br><br><br></p></div><div class="el-div"><div style="display:flex; justify-content:space-between; color:red">
+	<div>
+		2472008<br>
+		Christian Anthony Hermawan
+	</div>	
+	<div>
+		PR Case 12<br>
+		Statistika (A)
+	</div>
+	<div>
+		Hal 02<br>
+		31 Mei 2026
+	</div>
+</div></div><div class="el-hr"><hr></div><div class="el-h1"><h1 data-heading="1. Linear Regression" dir="auto" class="heading" id="1._Linear_Regression_0"><span class="heading-collapse-indicator collapse-indicator collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>1. Linear Regression</h1></div><div class="el-p"><p dir="auto">y = A + Bx</p></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">No.</th>
+<th align="center" dir="ltr">x</th>
+<th align="center" dir="ltr">y</th>
+<th align="center" dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D465 TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span></th>
+<th align="center" dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span></th>
+<th align="center" dir="ltr">xy</th>
+<th align="center" dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom></mjx-math></mjx-container></span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="auto">1</td>
+<td align="center" dir="auto">13</td>
+<td align="center" dir="auto">1,84</td>
+<td align="center" dir="auto">169</td>
+<td align="center" dir="auto">3,3856</td>
+<td align="center" dir="auto">23,92</td>
+<td align="center" dir="auto">1,406302279</td>
+</tr>
+<tr>
+<td dir="auto">2</td>
+<td align="center" dir="auto">20</td>
+<td align="center" dir="auto">1,57</td>
+<td align="center" dir="auto">400</td>
+<td align="center" dir="auto">2,4649</td>
+<td align="center" dir="auto">31,4</td>
+<td align="center" dir="auto">1,35068017</td>
+</tr>
+<tr>
+<td dir="auto">3</td>
+<td align="center" dir="auto">40</td>
+<td align="center" dir="auto">0,92</td>
+<td align="center" dir="auto">1600</td>
+<td align="center" dir="auto">0,8464</td>
+<td align="center" dir="auto">36,8</td>
+<td align="center" dir="auto">1,19175986</td>
+</tr>
+<tr>
+<td dir="auto">4</td>
+<td align="center" dir="auto">55</td>
+<td align="center" dir="auto">0,7</td>
+<td align="center" dir="auto">3025</td>
+<td align="center" dir="auto">0,49</td>
+<td align="center" dir="auto">38,5</td>
+<td align="center" dir="auto">1,072569626</td>
+</tr>
+<tr>
+<td dir="auto">5</td>
+<td align="center" dir="auto">70</td>
+<td align="center" dir="auto">0,84</td>
+<td align="center" dir="auto">4900</td>
+<td align="center" dir="auto">0,7056</td>
+<td align="center" dir="auto">58,8</td>
+<td align="center" dir="auto">0,953379393</td>
+</tr>
+<tr>
+<td dir="auto">6</td>
+<td align="center" dir="auto">79</td>
+<td align="center" dir="auto">0,77</td>
+<td align="center" dir="auto">6241</td>
+<td align="center" dir="auto">0,5929</td>
+<td align="center" dir="auto">60,83</td>
+<td align="center" dir="auto">0,881865253</td>
+</tr>
+<tr>
+<td dir="auto">7</td>
+<td align="center" dir="auto">88</td>
+<td align="center" dir="auto">0,69</td>
+<td align="center" dir="auto">7744</td>
+<td align="center" dir="auto">0,4761</td>
+<td align="center" dir="auto">60,72</td>
+<td align="center" dir="auto">0,810351114</td>
+</tr>
+<tr>
+<td dir="auto">8</td>
+<td align="center" dir="auto">110</td>
+<td align="center" dir="auto">0,61</td>
+<td align="center" dir="auto">12100</td>
+<td align="center" dir="auto">0,3721</td>
+<td align="center" dir="auto">67,1</td>
+<td align="center" dir="auto">0,635538772</td>
+</tr>
+<tr>
+<td dir="auto">9</td>
+<td align="center" dir="auto">121</td>
+<td align="center" dir="auto">0,57</td>
+<td align="center" dir="auto">14641</td>
+<td align="center" dir="auto">0,3249</td>
+<td align="center" dir="auto">68,97</td>
+<td align="center" dir="auto">0,548132601</td>
+</tr>
+<tr>
+<td dir="auto">10</td>
+<td align="center" dir="auto">130</td>
+<td align="center" dir="auto">0,53</td>
+<td align="center" dir="auto">16900</td>
+<td align="center" dir="auto">0,2809</td>
+<td align="center" dir="auto">68,9</td>
+<td align="center" dir="auto">0,476618461</td>
+</tr>
+<tr>
+<td dir="auto">11</td>
+<td align="center" dir="auto">139</td>
+<td align="center" dir="auto">0,51</td>
+<td align="center" dir="auto">19321</td>
+<td align="center" dir="auto">0,2601</td>
+<td align="center" dir="auto">70,89</td>
+<td align="center" dir="auto">0,405104321</td>
+</tr>
+<tr>
+<td dir="auto">12</td>
+<td align="center" dir="auto">150</td>
+<td align="center" dir="auto">0,5</td>
+<td align="center" dir="auto">22500</td>
+<td align="center" dir="auto">0,25</td>
+<td align="center" dir="auto">75</td>
+<td align="center" dir="auto">0,31769815</td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+</tr>
+<tr>
+<td dir="ltr"><strong>TOTAL</strong></td>
+<td align="center" dir="auto">1015</td>
+<td align="center" dir="auto">10,05</td>
+<td align="center" dir="auto">109541</td>
+<td align="center" dir="auto">10,4495</td>
+<td align="center" dir="auto">661,83</td>
+<td align="center" dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">Koefisien</th>
+<th dir="ltr">Correlation Tipe I</th>
+<th dir="ltr">Prediksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="ltr">B = -0,00795<br>A = 1,5096</td>
+<td dir="ltr">r = -0,85781<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,735846</td>
+<td dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msub><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom><mjx-script style="vertical-align: -0.15em;"><mjx-texatom size="s" texclass="ORD"><mjx-mn class="mjx-n"><mjx-c class="mjx-c31"></mjx-c><mjx-c class="mjx-c30"></mjx-c><mjx-c class="mjx-c30"></mjx-c></mjx-mn></mjx-texatom></mjx-script></mjx-msub></mjx-math></mjx-container></span> = 0,714999</td>
+</tr>
+</tbody>
+</table></div><div class="el-h1"><h1 data-heading="2. Exponential (e) regression" dir="auto" class="heading" id="2._Exponential_(e)_regression_0"><span class="heading-collapse-indicator collapse-indicator collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>2. Exponential (e) regression</h1></div><div class="el-p"><p dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi><mjx-mo class="mjx-n" space="4"><mjx-c class="mjx-c3D"></mjx-c></mjx-mo><mjx-mi class="mjx-i" space="4"><mjx-c class="mjx-c1D434 TEX-I"></mjx-c></mjx-mi><mjx-mtext class="mjx-n"><mjx-c class="mjx-cA0"></mjx-c></mjx-mtext><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D452 TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-texatom size="s" texclass="ORD"><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D435 TEX-I"></mjx-c></mjx-mi><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D465 TEX-I"></mjx-c></mjx-mi></mjx-texatom></mjx-script></mjx-msup></mjx-math></mjx-container></span></p></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">No</th>
+<th align="center" dir="ltr">x</th>
+<th align="center" dir="ltr">y</th>
+<th align="center" dir="ltr">X = x</th>
+<th align="center" dir="ltr">Y = ln y</th>
+<th align="center" dir="ltr">X^2</th>
+<th align="center" dir="ltr">Y^2</th>
+<th align="center" dir="ltr">XY</th>
+<th align="center" dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom></mjx-math></mjx-container></span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="auto">1</td>
+<td align="center" dir="auto">13</td>
+<td align="center" dir="auto">1,84</td>
+<td align="center" dir="auto">13</td>
+<td align="center" dir="auto">0,609766</td>
+<td align="center" dir="auto">169</td>
+<td align="center" dir="auto">0,371814</td>
+<td align="center" dir="auto">7,926952</td>
+<td align="center" dir="auto">1,395048</td>
+</tr>
+<tr>
+<td dir="auto">2</td>
+<td align="center" dir="auto">20</td>
+<td align="center" dir="auto">1,57</td>
+<td align="center" dir="auto">20</td>
+<td align="center" dir="auto">0,451076</td>
+<td align="center" dir="auto">400</td>
+<td align="center" dir="auto">0,203469</td>
+<td align="center" dir="auto">9,021512</td>
+<td align="center" dir="auto">1,315134</td>
+</tr>
+<tr>
+<td dir="auto">3</td>
+<td align="center" dir="auto">40</td>
+<td align="center" dir="auto">0,92</td>
+<td align="center" dir="auto">40</td>
+<td align="center" dir="auto">-0,08338</td>
+<td align="center" dir="auto">1600</td>
+<td align="center" dir="auto">0,006952</td>
+<td align="center" dir="auto">-3,33526</td>
+<td align="center" dir="auto">1,11115</td>
+</tr>
+<tr>
+<td dir="auto">4</td>
+<td align="center" dir="auto">55</td>
+<td align="center" dir="auto">0,7</td>
+<td align="center" dir="auto">55</td>
+<td align="center" dir="auto">-0,35667</td>
+<td align="center" dir="auto">3025</td>
+<td align="center" dir="auto">0,127217</td>
+<td align="center" dir="auto">-19,6171</td>
+<td align="center" dir="auto">0,979207</td>
+</tr>
+<tr>
+<td dir="auto">5</td>
+<td align="center" dir="auto">70</td>
+<td align="center" dir="auto">0,84</td>
+<td align="center" dir="auto">70</td>
+<td align="center" dir="auto">-0,17435</td>
+<td align="center" dir="auto">4900</td>
+<td align="center" dir="auto">0,030399</td>
+<td align="center" dir="auto">-12,2047</td>
+<td align="center" dir="auto">0,862932</td>
+</tr>
+<tr>
+<td dir="auto">6</td>
+<td align="center" dir="auto">79</td>
+<td align="center" dir="auto">0,77</td>
+<td align="center" dir="auto">79</td>
+<td align="center" dir="auto">-0,26136</td>
+<td align="center" dir="auto">6241</td>
+<td align="center" dir="auto">0,068312</td>
+<td align="center" dir="auto">-20,6478</td>
+<td align="center" dir="auto">0,799904</td>
+</tr>
+<tr>
+<td dir="auto">7</td>
+<td align="center" dir="auto">88</td>
+<td align="center" dir="auto">0,69</td>
+<td align="center" dir="auto">88</td>
+<td align="center" dir="auto">-0,37106</td>
+<td align="center" dir="auto">7744</td>
+<td align="center" dir="auto">0,137688</td>
+<td align="center" dir="auto">-32,6536</td>
+<td align="center" dir="auto">0,741479</td>
+</tr>
+<tr>
+<td dir="auto">8</td>
+<td align="center" dir="auto">110</td>
+<td align="center" dir="auto">0,61</td>
+<td align="center" dir="auto">110</td>
+<td align="center" dir="auto">-0,4943</td>
+<td align="center" dir="auto">12100</td>
+<td align="center" dir="auto">0,244329</td>
+<td align="center" dir="auto">-54,3726</td>
+<td align="center" dir="auto">0,616002</td>
+</tr>
+<tr>
+<td dir="auto">9</td>
+<td align="center" dir="auto">121</td>
+<td align="center" dir="auto">0,57</td>
+<td align="center" dir="auto">121</td>
+<td align="center" dir="auto">-0,56212</td>
+<td align="center" dir="auto">14641</td>
+<td align="center" dir="auto">0,315978</td>
+<td align="center" dir="auto">-68,0164</td>
+<td align="center" dir="auto">0,561466</td>
+</tr>
+<tr>
+<td dir="auto">10</td>
+<td align="center" dir="auto">130</td>
+<td align="center" dir="auto">0,53</td>
+<td align="center" dir="auto">130</td>
+<td align="center" dir="auto">-0,63488</td>
+<td align="center" dir="auto">16900</td>
+<td align="center" dir="auto">0,40307</td>
+<td align="center" dir="auto">-82,5342</td>
+<td align="center" dir="auto">0,520457</td>
+</tr>
+<tr>
+<td dir="auto">11</td>
+<td align="center" dir="auto">139</td>
+<td align="center" dir="auto">0,51</td>
+<td align="center" dir="auto">139</td>
+<td align="center" dir="auto">-0,67334</td>
+<td align="center" dir="auto">19321</td>
+<td align="center" dir="auto">0,453393</td>
+<td align="center" dir="auto">-93,5949</td>
+<td align="center" dir="auto">0,482443</td>
+</tr>
+<tr>
+<td dir="auto">12</td>
+<td align="center" dir="auto">150</td>
+<td align="center" dir="auto">0,5</td>
+<td align="center" dir="auto">150</td>
+<td align="center" dir="auto">-0,69315</td>
+<td align="center" dir="auto">22500</td>
+<td align="center" dir="auto">0,480453</td>
+<td align="center" dir="auto">-103,972</td>
+<td align="center" dir="auto">0,439731</td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+</tr>
+<tr>
+<td dir="ltr"><strong>TOTAL</strong></td>
+<td align="center" dir="auto">1015</td>
+<td align="center" dir="auto">10,05</td>
+<td align="center" dir="auto">1015</td>
+<td align="center" dir="auto">-3,24378</td>
+<td align="center" dir="auto">109541</td>
+<td align="center" dir="auto">2,843075</td>
+<td align="center" dir="auto">-474</td>
+<td align="center" dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">Koefisien</th>
+<th dir="auto"></th>
+<th dir="auto"></th>
+<th dir="ltr">Correlation</th>
+<th dir="ltr">Prediksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="ltr">D = -0,008427159<br>C = 0,442482031</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe I</td>
+<td dir="ltr">r = -0,924988984<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,855604621</td>
+<td dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msub><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom><mjx-script style="vertical-align: -0.15em;"><mjx-texatom size="s" texclass="ORD"><mjx-mn class="mjx-n"><mjx-c class="mjx-c31"></mjx-c><mjx-c class="mjx-c30"></mjx-c><mjx-c class="mjx-c30"></mjx-c></mjx-mn></mjx-texatom></mjx-script></mjx-msub></mjx-math></mjx-container></span> = 0,670163269</td>
+</tr>
+<tr>
+<td dir="ltr">B = -0,008427159<br>A = 1,556565873</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe II</td>
+<td dir="ltr">r = 0,915862798<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,838804664</td>
+<td dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-br"><br>
+<div style="display:flex; justify-content:space-between; color:red">
+	<div>
+		2472008<br>
+		Christian Anthony Hermawan
+	</div>	
+	<div>
+		PR Case 12<br>
+		Statistika (A)
+	</div>
+	<div>
+		Hal 03<br>
+		31 Mei 2026
+	</div>
+</div></div><div class="el-hr"><hr></div><div class="el-h1"><h1 data-heading="3. Exponential (2) regression" dir="auto" class="heading" id="3._Exponential_(2)_regression_0"><span class="heading-collapse-indicator collapse-indicator collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>3. Exponential (2) regression</h1></div><div class="el-p"><p dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi><mjx-mo class="mjx-n" space="4"><mjx-c class="mjx-c3D"></mjx-c></mjx-mo><mjx-mi class="mjx-i" space="4"><mjx-c class="mjx-c1D434 TEX-I"></mjx-c></mjx-mi><mjx-mtext class="mjx-n"><mjx-c class="mjx-cA0"></mjx-c></mjx-mtext><mjx-msup><mjx-mn class="mjx-n"><mjx-c class="mjx-c32"></mjx-c></mjx-mn><mjx-script style="vertical-align: 0.363em;"><mjx-texatom size="s" texclass="ORD"><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D435 TEX-I"></mjx-c></mjx-mi><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D465 TEX-I"></mjx-c></mjx-mi></mjx-texatom></mjx-script></mjx-msup></mjx-math></mjx-container></span></p></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">No</th>
+<th align="center" dir="ltr">x</th>
+<th align="center" dir="ltr">y</th>
+<th align="center" dir="ltr">X = x</th>
+<th align="center" dir="ltr">Y = ln y</th>
+<th align="center" dir="ltr">X^2</th>
+<th align="center" dir="ltr">Y^2</th>
+<th align="center" dir="ltr">XY</th>
+<th align="center" dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom></mjx-math></mjx-container></span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="auto">1</td>
+<td align="center" dir="auto">13</td>
+<td align="center" dir="auto">1,84</td>
+<td align="center" dir="auto">13</td>
+<td align="center" dir="auto">0,609766</td>
+<td align="center" dir="auto">169</td>
+<td align="center" dir="auto">0,371814</td>
+<td align="center" dir="auto">7,926952</td>
+<td align="center" dir="auto">1,395048</td>
+</tr>
+<tr>
+<td dir="auto">2</td>
+<td align="center" dir="auto">20</td>
+<td align="center" dir="auto">1,57</td>
+<td align="center" dir="auto">20</td>
+<td align="center" dir="auto">0,451076</td>
+<td align="center" dir="auto">400</td>
+<td align="center" dir="auto">0,203469</td>
+<td align="center" dir="auto">9,021512</td>
+<td align="center" dir="auto">1,315134</td>
+</tr>
+<tr>
+<td dir="auto">3</td>
+<td align="center" dir="auto">40</td>
+<td align="center" dir="auto">0,92</td>
+<td align="center" dir="auto">40</td>
+<td align="center" dir="auto">-0,08338</td>
+<td align="center" dir="auto">1600</td>
+<td align="center" dir="auto">0,006952</td>
+<td align="center" dir="auto">-3,33526</td>
+<td align="center" dir="auto">1,11115</td>
+</tr>
+<tr>
+<td dir="auto">4</td>
+<td align="center" dir="auto">55</td>
+<td align="center" dir="auto">0,7</td>
+<td align="center" dir="auto">55</td>
+<td align="center" dir="auto">-0,35667</td>
+<td align="center" dir="auto">3025</td>
+<td align="center" dir="auto">0,127217</td>
+<td align="center" dir="auto">-19,6171</td>
+<td align="center" dir="auto">0,979207</td>
+</tr>
+<tr>
+<td dir="auto">5</td>
+<td align="center" dir="auto">70</td>
+<td align="center" dir="auto">0,84</td>
+<td align="center" dir="auto">70</td>
+<td align="center" dir="auto">-0,17435</td>
+<td align="center" dir="auto">4900</td>
+<td align="center" dir="auto">0,030399</td>
+<td align="center" dir="auto">-12,2047</td>
+<td align="center" dir="auto">0,862932</td>
+</tr>
+<tr>
+<td dir="auto">6</td>
+<td align="center" dir="auto">79</td>
+<td align="center" dir="auto">0,77</td>
+<td align="center" dir="auto">79</td>
+<td align="center" dir="auto">-0,26136</td>
+<td align="center" dir="auto">6241</td>
+<td align="center" dir="auto">0,068312</td>
+<td align="center" dir="auto">-20,6478</td>
+<td align="center" dir="auto">0,799904</td>
+</tr>
+<tr>
+<td dir="auto">7</td>
+<td align="center" dir="auto">88</td>
+<td align="center" dir="auto">0,69</td>
+<td align="center" dir="auto">88</td>
+<td align="center" dir="auto">-0,37106</td>
+<td align="center" dir="auto">7744</td>
+<td align="center" dir="auto">0,137688</td>
+<td align="center" dir="auto">-32,6536</td>
+<td align="center" dir="auto">0,741479</td>
+</tr>
+<tr>
+<td dir="auto">8</td>
+<td align="center" dir="auto">110</td>
+<td align="center" dir="auto">0,61</td>
+<td align="center" dir="auto">110</td>
+<td align="center" dir="auto">-0,4943</td>
+<td align="center" dir="auto">12100</td>
+<td align="center" dir="auto">0,244329</td>
+<td align="center" dir="auto">-54,3726</td>
+<td align="center" dir="auto">0,616002</td>
+</tr>
+<tr>
+<td dir="auto">9</td>
+<td align="center" dir="auto">121</td>
+<td align="center" dir="auto">0,57</td>
+<td align="center" dir="auto">121</td>
+<td align="center" dir="auto">-0,56212</td>
+<td align="center" dir="auto">14641</td>
+<td align="center" dir="auto">0,315978</td>
+<td align="center" dir="auto">-68,0164</td>
+<td align="center" dir="auto">0,561466</td>
+</tr>
+<tr>
+<td dir="auto">10</td>
+<td align="center" dir="auto">130</td>
+<td align="center" dir="auto">0,53</td>
+<td align="center" dir="auto">130</td>
+<td align="center" dir="auto">-0,63488</td>
+<td align="center" dir="auto">16900</td>
+<td align="center" dir="auto">0,40307</td>
+<td align="center" dir="auto">-82,5342</td>
+<td align="center" dir="auto">0,520457</td>
+</tr>
+<tr>
+<td dir="auto">11</td>
+<td align="center" dir="auto">139</td>
+<td align="center" dir="auto">0,51</td>
+<td align="center" dir="auto">139</td>
+<td align="center" dir="auto">-0,67334</td>
+<td align="center" dir="auto">19321</td>
+<td align="center" dir="auto">0,453393</td>
+<td align="center" dir="auto">-93,5949</td>
+<td align="center" dir="auto">0,482443</td>
+</tr>
+<tr>
+<td dir="auto">12</td>
+<td align="center" dir="auto">150</td>
+<td align="center" dir="auto">0,5</td>
+<td align="center" dir="auto">150</td>
+<td align="center" dir="auto">-0,69315</td>
+<td align="center" dir="auto">22500</td>
+<td align="center" dir="auto">0,480453</td>
+<td align="center" dir="auto">-103,972</td>
+<td align="center" dir="auto">0,439731</td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+</tr>
+<tr>
+<td dir="ltr"><strong>TOTAL</strong></td>
+<td align="center" dir="auto">1015</td>
+<td align="center" dir="auto">10,05</td>
+<td align="center" dir="auto">1015</td>
+<td align="center" dir="auto">-3,24378</td>
+<td align="center" dir="auto">109541</td>
+<td align="center" dir="auto">2,843075</td>
+<td align="center" dir="auto">-474</td>
+<td align="center" dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">Koefisien</th>
+<th dir="auto"></th>
+<th dir="auto"></th>
+<th dir="ltr">Correlation</th>
+<th dir="ltr">Prediksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="ltr">D = -0,008427159<br>C = 0,442482031</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe I</td>
+<td dir="ltr">r = -0,924988984<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,855604621</td>
+<td dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msub><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom><mjx-script style="vertical-align: -0.15em;"><mjx-texatom size="s" texclass="ORD"><mjx-mn class="mjx-n"><mjx-c class="mjx-c31"></mjx-c><mjx-c class="mjx-c30"></mjx-c><mjx-c class="mjx-c30"></mjx-c></mjx-mn></mjx-texatom></mjx-script></mjx-msub></mjx-math></mjx-container></span> = 0,670163269</td>
+</tr>
+<tr>
+<td dir="ltr">B = -0,012157821<br>A = 1,556565873</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe II</td>
+<td dir="ltr">r = 0,915862798<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,838804664</td>
+<td dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-h1"><h1 data-heading="4. Exponential (AB) regression" dir="auto" class="heading" id="4._Exponential_(AB)_regression_0"><span class="heading-collapse-indicator collapse-indicator collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>4. Exponential (AB) regression</h1></div><div class="el-p"><p dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi><mjx-mo class="mjx-n" space="4"><mjx-c class="mjx-c3D"></mjx-c></mjx-mo><mjx-mi class="mjx-i" space="4"><mjx-c class="mjx-c1D434 TEX-I"></mjx-c></mjx-mi><mjx-mtext class="mjx-n"><mjx-c class="mjx-cA0"></mjx-c></mjx-mtext><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D435 TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mi class="mjx-i" size="s"><mjx-c class="mjx-c1D465 TEX-I"></mjx-c></mjx-mi></mjx-script></mjx-msup></mjx-math></mjx-container></span></p></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">No</th>
+<th align="center" dir="ltr">x</th>
+<th align="center" dir="ltr">y</th>
+<th align="center" dir="ltr">X = x</th>
+<th align="center" dir="ltr">Y = ln y</th>
+<th align="center" dir="ltr">X^2</th>
+<th align="center" dir="ltr">Y^2</th>
+<th align="center" dir="ltr">XY</th>
+<th align="center" dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom></mjx-math></mjx-container></span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="auto">1</td>
+<td align="center" dir="auto">13</td>
+<td align="center" dir="auto">1,84</td>
+<td align="center" dir="auto">13</td>
+<td align="center" dir="auto">0,609766</td>
+<td align="center" dir="auto">169</td>
+<td align="center" dir="auto">0,371814</td>
+<td align="center" dir="auto">7,926952</td>
+<td align="center" dir="auto">1,395048</td>
+</tr>
+<tr>
+<td dir="auto">2</td>
+<td align="center" dir="auto">20</td>
+<td align="center" dir="auto">1,57</td>
+<td align="center" dir="auto">20</td>
+<td align="center" dir="auto">0,451076</td>
+<td align="center" dir="auto">400</td>
+<td align="center" dir="auto">0,203469</td>
+<td align="center" dir="auto">9,021512</td>
+<td align="center" dir="auto">1,315134</td>
+</tr>
+<tr>
+<td dir="auto">3</td>
+<td align="center" dir="auto">40</td>
+<td align="center" dir="auto">0,92</td>
+<td align="center" dir="auto">40</td>
+<td align="center" dir="auto">-0,08338</td>
+<td align="center" dir="auto">1600</td>
+<td align="center" dir="auto">0,006952</td>
+<td align="center" dir="auto">-3,33526</td>
+<td align="center" dir="auto">1,11115</td>
+</tr>
+<tr>
+<td dir="auto">4</td>
+<td align="center" dir="auto">55</td>
+<td align="center" dir="auto">0,7</td>
+<td align="center" dir="auto">55</td>
+<td align="center" dir="auto">-0,35667</td>
+<td align="center" dir="auto">3025</td>
+<td align="center" dir="auto">0,127217</td>
+<td align="center" dir="auto">-19,6171</td>
+<td align="center" dir="auto">0,979207</td>
+</tr>
+<tr>
+<td dir="auto">5</td>
+<td align="center" dir="auto">70</td>
+<td align="center" dir="auto">0,84</td>
+<td align="center" dir="auto">70</td>
+<td align="center" dir="auto">-0,17435</td>
+<td align="center" dir="auto">4900</td>
+<td align="center" dir="auto">0,030399</td>
+<td align="center" dir="auto">-12,2047</td>
+<td align="center" dir="auto">0,862932</td>
+</tr>
+<tr>
+<td dir="auto">6</td>
+<td align="center" dir="auto">79</td>
+<td align="center" dir="auto">0,77</td>
+<td align="center" dir="auto">79</td>
+<td align="center" dir="auto">-0,26136</td>
+<td align="center" dir="auto">6241</td>
+<td align="center" dir="auto">0,068312</td>
+<td align="center" dir="auto">-20,6478</td>
+<td align="center" dir="auto">0,799904</td>
+</tr>
+<tr>
+<td dir="auto">7</td>
+<td align="center" dir="auto">88</td>
+<td align="center" dir="auto">0,69</td>
+<td align="center" dir="auto">88</td>
+<td align="center" dir="auto">-0,37106</td>
+<td align="center" dir="auto">7744</td>
+<td align="center" dir="auto">0,137688</td>
+<td align="center" dir="auto">-32,6536</td>
+<td align="center" dir="auto">0,741479</td>
+</tr>
+<tr>
+<td dir="auto">8</td>
+<td align="center" dir="auto">110</td>
+<td align="center" dir="auto">0,61</td>
+<td align="center" dir="auto">110</td>
+<td align="center" dir="auto">-0,4943</td>
+<td align="center" dir="auto">12100</td>
+<td align="center" dir="auto">0,244329</td>
+<td align="center" dir="auto">-54,3726</td>
+<td align="center" dir="auto">0,616002</td>
+</tr>
+<tr>
+<td dir="auto">9</td>
+<td align="center" dir="auto">121</td>
+<td align="center" dir="auto">0,57</td>
+<td align="center" dir="auto">121</td>
+<td align="center" dir="auto">-0,56212</td>
+<td align="center" dir="auto">14641</td>
+<td align="center" dir="auto">0,315978</td>
+<td align="center" dir="auto">-68,0164</td>
+<td align="center" dir="auto">0,561466</td>
+</tr>
+<tr>
+<td dir="auto">10</td>
+<td align="center" dir="auto">130</td>
+<td align="center" dir="auto">0,53</td>
+<td align="center" dir="auto">130</td>
+<td align="center" dir="auto">-0,63488</td>
+<td align="center" dir="auto">16900</td>
+<td align="center" dir="auto">0,40307</td>
+<td align="center" dir="auto">-82,5342</td>
+<td align="center" dir="auto">0,520457</td>
+</tr>
+<tr>
+<td dir="auto">11</td>
+<td align="center" dir="auto">139</td>
+<td align="center" dir="auto">0,51</td>
+<td align="center" dir="auto">139</td>
+<td align="center" dir="auto">-0,67334</td>
+<td align="center" dir="auto">19321</td>
+<td align="center" dir="auto">0,453393</td>
+<td align="center" dir="auto">-93,5949</td>
+<td align="center" dir="auto">0,482443</td>
+</tr>
+<tr>
+<td dir="auto">12</td>
+<td align="center" dir="auto">150</td>
+<td align="center" dir="auto">0,5</td>
+<td align="center" dir="auto">150</td>
+<td align="center" dir="auto">-0,69315</td>
+<td align="center" dir="auto">22500</td>
+<td align="center" dir="auto">0,480453</td>
+<td align="center" dir="auto">-103,972</td>
+<td align="center" dir="auto">0,439731</td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+</tr>
+<tr>
+<td dir="ltr"><strong>TOTAL</strong></td>
+<td align="center" dir="auto">1015</td>
+<td align="center" dir="auto">10,05</td>
+<td align="center" dir="auto">1015</td>
+<td align="center" dir="auto">-3,24378</td>
+<td align="center" dir="auto">109541</td>
+<td align="center" dir="auto">2,843075</td>
+<td align="center" dir="auto">-474</td>
+<td align="center" dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">Koefisien</th>
+<th dir="auto"></th>
+<th dir="auto"></th>
+<th dir="ltr">Correlation</th>
+<th dir="ltr">Prediksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="ltr">D = -0,008427159<br>C = 0,442482031</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe I</td>
+<td dir="ltr">r = -0,924988984<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,855604621</td>
+<td dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msub><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom><mjx-script style="vertical-align: -0.15em;"><mjx-texatom size="s" texclass="ORD"><mjx-mn class="mjx-n"><mjx-c class="mjx-c31"></mjx-c><mjx-c class="mjx-c30"></mjx-c><mjx-c class="mjx-c30"></mjx-c></mjx-mn></mjx-texatom></mjx-script></mjx-msub></mjx-math></mjx-container></span> = 0,670163269</td>
+</tr>
+<tr>
+<td dir="ltr">B = 0,99160825<br>A = 1,556565873</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe II</td>
+<td dir="ltr">r = 0,915862798<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,838804664</td>
+<td dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-div"><div style="display:flex; justify-content:space-between; color:red">
+	<div>
+		2472008<br>
+		Christian Anthony Hermawan
+	</div>	
+	<div>
+		PR Case 12<br>
+		Statistika (A)
+	</div>
+	<div>
+		Hal 04<br>
+		31 Mei 2026
+	</div>
+</div></div><div class="el-hr"><hr></div><div class="el-h1"><h1 data-heading="5. Logarithmic regression" dir="auto" class="heading" id="5._Logarithmic_regression_0"><span class="heading-collapse-indicator collapse-indicator collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>5. Logarithmic regression</h1></div><div class="el-p"><p dir="auto">y = A + B ln x</p></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">No</th>
+<th align="center" dir="ltr">x</th>
+<th align="center" dir="ltr">y</th>
+<th align="center" dir="ltr">X = ln x</th>
+<th align="center" dir="ltr">Y = y</th>
+<th align="center" dir="ltr">X^2</th>
+<th align="center" dir="ltr">Y^2</th>
+<th align="center" dir="ltr">XY</th>
+<th align="center" dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom></mjx-math></mjx-container></span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="auto">1</td>
+<td align="center" dir="auto">13</td>
+<td align="center" dir="auto">1,84</td>
+<td align="center" dir="auto">2,564949</td>
+<td align="center" dir="auto">1,84</td>
+<td align="center" dir="auto">6,578965</td>
+<td align="center" dir="auto">3,3856</td>
+<td align="center" dir="auto">4,719507</td>
+<td align="center" dir="auto">1,713813</td>
+</tr>
+<tr>
+<td dir="auto">2</td>
+<td align="center" dir="auto">20</td>
+<td align="center" dir="auto">1,57</td>
+<td align="center" dir="auto">2,995732</td>
+<td align="center" dir="auto">1,57</td>
+<td align="center" dir="auto">8,974412</td>
+<td align="center" dir="auto">2,4649</td>
+<td align="center" dir="auto">4,7033</td>
+<td align="center" dir="auto">1,485965</td>
+</tr>
+<tr>
+<td dir="auto">3</td>
+<td align="center" dir="auto">40</td>
+<td align="center" dir="auto">0,92</td>
+<td align="center" dir="auto">3,688879</td>
+<td align="center" dir="auto">0,92</td>
+<td align="center" dir="auto">13,60783</td>
+<td align="center" dir="auto">0,8464</td>
+<td align="center" dir="auto">3,393769</td>
+<td align="center" dir="auto">1,119348</td>
+</tr>
+<tr>
+<td dir="auto">4</td>
+<td align="center" dir="auto">55</td>
+<td align="center" dir="auto">0,7</td>
+<td align="center" dir="auto">4,007333</td>
+<td align="center" dir="auto">0,7</td>
+<td align="center" dir="auto">16,05872</td>
+<td align="center" dir="auto">0,49</td>
+<td align="center" dir="auto">2,805133</td>
+<td align="center" dir="auto">0,950912</td>
+</tr>
+<tr>
+<td dir="auto">5</td>
+<td align="center" dir="auto">70</td>
+<td align="center" dir="auto">0,84</td>
+<td align="center" dir="auto">4,248495</td>
+<td align="center" dir="auto">0,84</td>
+<td align="center" dir="auto">18,04971</td>
+<td align="center" dir="auto">0,7056</td>
+<td align="center" dir="auto">3,568736</td>
+<td align="center" dir="auto">0,823358</td>
+</tr>
+<tr>
+<td dir="auto">6</td>
+<td align="center" dir="auto">79</td>
+<td align="center" dir="auto">0,77</td>
+<td align="center" dir="auto">4,369448</td>
+<td align="center" dir="auto">0,77</td>
+<td align="center" dir="auto">19,09207</td>
+<td align="center" dir="auto">0,5929</td>
+<td align="center" dir="auto">3,364475</td>
+<td align="center" dir="auto">0,759384</td>
+</tr>
+<tr>
+<td dir="auto">7</td>
+<td align="center" dir="auto">88</td>
+<td align="center" dir="auto">0,69</td>
+<td align="center" dir="auto">4,477337</td>
+<td align="center" dir="auto">0,69</td>
+<td align="center" dir="auto">20,04654</td>
+<td align="center" dir="auto">0,4761</td>
+<td align="center" dir="auto">3,089362</td>
+<td align="center" dir="auto">0,70232</td>
+</tr>
+<tr>
+<td dir="auto">8</td>
+<td align="center" dir="auto">110</td>
+<td align="center" dir="auto">0,61</td>
+<td align="center" dir="auto">4,70048</td>
+<td align="center" dir="auto">0,61</td>
+<td align="center" dir="auto">22,09452</td>
+<td align="center" dir="auto">0,3721</td>
+<td align="center" dir="auto">2,867293</td>
+<td align="center" dir="auto">0,584296</td>
+</tr>
+<tr>
+<td dir="auto">9</td>
+<td align="center" dir="auto">121</td>
+<td align="center" dir="auto">0,57</td>
+<td align="center" dir="auto">4,795791</td>
+<td align="center" dir="auto">0,57</td>
+<td align="center" dir="auto">22,99961</td>
+<td align="center" dir="auto">0,3249</td>
+<td align="center" dir="auto">2,733601</td>
+<td align="center" dir="auto">0,533884</td>
+</tr>
+<tr>
+<td dir="auto">10</td>
+<td align="center" dir="auto">130</td>
+<td align="center" dir="auto">0,53</td>
+<td align="center" dir="auto">4,867534</td>
+<td align="center" dir="auto">0,53</td>
+<td align="center" dir="auto">23,69289</td>
+<td align="center" dir="auto">0,2809</td>
+<td align="center" dir="auto">2,579793</td>
+<td align="center" dir="auto">0,495938</td>
+</tr>
+<tr>
+<td dir="auto">11</td>
+<td align="center" dir="auto">139</td>
+<td align="center" dir="auto">0,51</td>
+<td align="center" dir="auto">4,934474</td>
+<td align="center" dir="auto">0,51</td>
+<td align="center" dir="auto">24,34903</td>
+<td align="center" dir="auto">0,2601</td>
+<td align="center" dir="auto">2,516582</td>
+<td align="center" dir="auto">0,460533</td>
+</tr>
+<tr>
+<td dir="auto">12</td>
+<td align="center" dir="auto">150</td>
+<td align="center" dir="auto">0,5</td>
+<td align="center" dir="auto">5,010635</td>
+<td align="center" dir="auto">0,5</td>
+<td align="center" dir="auto">25,10647</td>
+<td align="center" dir="auto">0,25</td>
+<td align="center" dir="auto">2,505318</td>
+<td align="center" dir="auto">0,42025</td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+</tr>
+<tr>
+<td dir="ltr"><strong>TOTAL</strong></td>
+<td align="center" dir="auto">1015</td>
+<td align="center" dir="auto">10,05</td>
+<td align="center" dir="auto">50,66109</td>
+<td align="center" dir="auto">10,05</td>
+<td align="center" dir="auto">220,6508</td>
+<td align="center" dir="auto">10,4495</td>
+<td align="center" dir="auto">38,84687</td>
+<td align="center" dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">Koefisien</th>
+<th dir="auto"></th>
+<th dir="auto"></th>
+<th dir="ltr">Correlation</th>
+<th dir="ltr">Prediksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="ltr">D = -0,528916412<br>C = 3,070456775</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe I</td>
+<td dir="ltr">r = -0,965417494<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,932030937</td>
+<td dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msub><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom><mjx-script style="vertical-align: -0.15em;"><mjx-texatom size="s" texclass="ORD"><mjx-mn class="mjx-n"><mjx-c class="mjx-c31"></mjx-c><mjx-c class="mjx-c30"></mjx-c><mjx-c class="mjx-c30"></mjx-c></mjx-mn></mjx-texatom></mjx-script></mjx-msub></mjx-math></mjx-container></span> = 0,634706684</td>
+</tr>
+<tr>
+<td dir="ltr">B = -0,528916412<br>A = 3,070456775</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe II</td>
+<td dir="ltr">r = 0,965417494<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,932030937</td>
+<td dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-h1"><h1 data-heading="6. Power regression" dir="auto" class="heading" id="6._Power_regression_0"><span class="heading-collapse-indicator collapse-indicator collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>6. Power regression</h1></div><div class="el-p"><p dir="auto">y = <span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D434 TEX-I"></mjx-c></mjx-mi><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D465 TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mi class="mjx-i" size="s"><mjx-c class="mjx-c1D435 TEX-I"></mjx-c></mjx-mi></mjx-script></mjx-msup></mjx-math></mjx-container></span></p></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">No</th>
+<th align="center" dir="ltr">x</th>
+<th align="center" dir="ltr">y</th>
+<th align="center" dir="ltr">X = ln x</th>
+<th align="center" dir="ltr">Y = ln y</th>
+<th align="center" dir="ltr">X^2</th>
+<th align="center" dir="ltr">Y^2</th>
+<th align="center" dir="ltr">XY</th>
+<th align="center" dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom></mjx-math></mjx-container></span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="auto">1</td>
+<td align="center" dir="auto">13</td>
+<td align="center" dir="auto">1,84</td>
+<td align="center" dir="auto">2,564949</td>
+<td align="center" dir="auto">0,609766</td>
+<td align="center" dir="auto">6,578965</td>
+<td align="center" dir="auto">0,371814</td>
+<td align="center" dir="auto">1,564018</td>
+<td align="center" dir="auto">1,830703</td>
+</tr>
+<tr>
+<td dir="auto">2</td>
+<td align="center" dir="auto">20</td>
+<td align="center" dir="auto">1,57</td>
+<td align="center" dir="auto">2,995732</td>
+<td align="center" dir="auto">0,451076</td>
+<td align="center" dir="auto">8,974412</td>
+<td align="center" dir="auto">0,203469</td>
+<td align="center" dir="auto">1,351302</td>
+<td align="center" dir="auto">1,45818</td>
+</tr>
+<tr>
+<td dir="auto">3</td>
+<td align="center" dir="auto">40</td>
+<td align="center" dir="auto">0,92</td>
+<td align="center" dir="auto">3,688879</td>
+<td align="center" dir="auto">-0,08338</td>
+<td align="center" dir="auto">13,60783</td>
+<td align="center" dir="auto">0,006952</td>
+<td align="center" dir="auto">-0,30758</td>
+<td align="center" dir="auto">1,011177</td>
+</tr>
+<tr>
+<td dir="auto">4</td>
+<td align="center" dir="auto">55</td>
+<td align="center" dir="auto">0,7</td>
+<td align="center" dir="auto">4,007333</td>
+<td align="center" dir="auto">-0,35667</td>
+<td align="center" dir="auto">16,05872</td>
+<td align="center" dir="auto">0,127217</td>
+<td align="center" dir="auto">-1,42932</td>
+<td align="center" dir="auto">0,854644</td>
+</tr>
+<tr>
+<td dir="auto">5</td>
+<td align="center" dir="auto">70</td>
+<td align="center" dir="auto">0,84</td>
+<td align="center" dir="auto">4,248495</td>
+<td align="center" dir="auto">-0,17435</td>
+<td align="center" dir="auto">18,04971</td>
+<td align="center" dir="auto">0,030399</td>
+<td align="center" dir="auto">-0,74074</td>
+<td align="center" dir="auto">0,752438</td>
+</tr>
+<tr>
+<td dir="auto">6</td>
+<td align="center" dir="auto">79</td>
+<td align="center" dir="auto">0,77</td>
+<td align="center" dir="auto">4,369448</td>
+<td align="center" dir="auto">-0,26136</td>
+<td align="center" dir="auto">19,09207</td>
+<td align="center" dir="auto">0,068312</td>
+<td align="center" dir="auto">-1,14202</td>
+<td align="center" dir="auto">0,705876</td>
+</tr>
+<tr>
+<td dir="auto">7</td>
+<td align="center" dir="auto">88</td>
+<td align="center" dir="auto">0,69</td>
+<td align="center" dir="auto">4,477337</td>
+<td align="center" dir="auto">-0,37106</td>
+<td align="center" dir="auto">20,04654</td>
+<td align="center" dir="auto">0,137688</td>
+<td align="center" dir="auto">-1,66138</td>
+<td align="center" dir="auto">0,66678</td>
+</tr>
+<tr>
+<td dir="auto">8</td>
+<td align="center" dir="auto">110</td>
+<td align="center" dir="auto">0,61</td>
+<td align="center" dir="auto">4,70048</td>
+<td align="center" dir="auto">-0,4943</td>
+<td align="center" dir="auto">22,09452</td>
+<td align="center" dir="auto">0,244329</td>
+<td align="center" dir="auto">-2,32343</td>
+<td align="center" dir="auto">0,592654</td>
+</tr>
+<tr>
+<td dir="auto">9</td>
+<td align="center" dir="auto">121</td>
+<td align="center" dir="auto">0,57</td>
+<td align="center" dir="auto">4,795791</td>
+<td align="center" dir="auto">-0,56212</td>
+<td align="center" dir="auto">22,99961</td>
+<td align="center" dir="auto">0,315978</td>
+<td align="center" dir="auto">-2,6958</td>
+<td align="center" dir="auto">0,56356</td>
+</tr>
+<tr>
+<td dir="auto">10</td>
+<td align="center" dir="auto">130</td>
+<td align="center" dir="auto">0,53</td>
+<td align="center" dir="auto">4,867534</td>
+<td align="center" dir="auto">-0,63488</td>
+<td align="center" dir="auto">23,69289</td>
+<td align="center" dir="auto">0,40307</td>
+<td align="center" dir="auto">-3,09029</td>
+<td align="center" dir="auto">0,542606</td>
+</tr>
+<tr>
+<td dir="auto">11</td>
+<td align="center" dir="auto">139</td>
+<td align="center" dir="auto">0,51</td>
+<td align="center" dir="auto">4,934474</td>
+<td align="center" dir="auto">-0,67334</td>
+<td align="center" dir="auto">24,34903</td>
+<td align="center" dir="auto">0,453393</td>
+<td align="center" dir="auto">-3,3226</td>
+<td align="center" dir="auto">0,523759</td>
+</tr>
+<tr>
+<td dir="auto">12</td>
+<td align="center" dir="auto">150</td>
+<td align="center" dir="auto">0,5</td>
+<td align="center" dir="auto">5,010635</td>
+<td align="center" dir="auto">-0,69315</td>
+<td align="center" dir="auto">25,10647</td>
+<td align="center" dir="auto">0,480453</td>
+<td align="center" dir="auto">-3,47311</td>
+<td align="center" dir="auto">0,503109</td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+</tr>
+<tr>
+<td dir="ltr"><strong>TOTAL</strong></td>
+<td align="center" dir="auto">1015</td>
+<td align="center" dir="auto">10,05</td>
+<td align="center" dir="auto">50,66109</td>
+<td align="center" dir="auto">-3,24378</td>
+<td align="center" dir="auto">220,6508</td>
+<td align="center" dir="auto">2,843075</td>
+<td align="center" dir="auto">-17,271</td>
+<td align="center" dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">Koefisien</th>
+<th dir="auto"></th>
+<th dir="auto"></th>
+<th dir="ltr">Correlation</th>
+<th dir="ltr">Prediksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="ltr">D = -0,528133211<br>C = 1,959335086</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe I</td>
+<td dir="ltr">r = -0,980128418<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,960651715</td>
+<td dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msub><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom><mjx-script style="vertical-align: -0.15em;"><mjx-texatom size="s" texclass="ORD"><mjx-mn class="mjx-n"><mjx-c class="mjx-c31"></mjx-c><mjx-c class="mjx-c30"></mjx-c><mjx-c class="mjx-c30"></mjx-c></mjx-mn></mjx-texatom></mjx-script></mjx-msub></mjx-math></mjx-container></span> = 0,62324958</td>
+</tr>
+<tr>
+<td dir="ltr">B = -0,528133211<br>A = 7,094608193</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe II</td>
+<td dir="ltr">r = 0,985961927<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,972120921</td>
+<td dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-div"><div style="display:flex; justify-content:space-between; color:red">
+	<div>
+		2472008<br>
+		Christian Anthony Hermawan
+	</div>	
+	<div>
+		PR Case 12<br>
+		Statistika (A)
+	</div>
+	<div>
+		Hal 05<br>
+		31 Mei 2026
+	</div>
+</div></div><div class="el-hr"><hr></div><div class="el-h1"><h1 data-heading="7. Inverse regression" dir="auto" class="heading" id="7._Inverse_regression_0"><span class="heading-collapse-indicator collapse-indicator collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>7. Inverse regression</h1></div><div class="el-p"><p dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi><mjx-mo class="mjx-n" space="4"><mjx-c class="mjx-c3D"></mjx-c></mjx-mo><mjx-mi class="mjx-i" space="4"><mjx-c class="mjx-c1D434 TEX-I"></mjx-c></mjx-mi><mjx-mo class="mjx-n" space="3"><mjx-c class="mjx-c2B"></mjx-c></mjx-mo><mjx-mfrac space="3"><mjx-frac><mjx-num><mjx-nstrut></mjx-nstrut><mjx-mi class="mjx-i" size="s"><mjx-c class="mjx-c1D435 TEX-I"></mjx-c></mjx-mi></mjx-num><mjx-dbox><mjx-dtable><mjx-line></mjx-line><mjx-row><mjx-den><mjx-dstrut></mjx-dstrut><mjx-mi class="mjx-i" size="s"><mjx-c class="mjx-c1D465 TEX-I"></mjx-c></mjx-mi></mjx-den></mjx-row></mjx-dtable></mjx-dbox></mjx-frac></mjx-mfrac></mjx-math></mjx-container></span></p></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">No</th>
+<th dir="ltr">x</th>
+<th dir="ltr">y</th>
+<th dir="ltr">X = 1/x</th>
+<th dir="ltr">Y = y</th>
+<th dir="ltr">X^2</th>
+<th dir="ltr">Y^2</th>
+<th dir="ltr">XY</th>
+<th dir="ltr">y_pred</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="auto">1</td>
+<td dir="auto">13</td>
+<td dir="auto">1,84</td>
+<td dir="auto">0,076923</td>
+<td dir="auto">1,84</td>
+<td dir="auto">0,005917</td>
+<td dir="auto">3,3856</td>
+<td dir="auto">0,141538</td>
+<td dir="auto">1,942165</td>
+</tr>
+<tr>
+<td dir="auto">2</td>
+<td dir="auto">20</td>
+<td dir="auto">1,57</td>
+<td dir="auto">0,05</td>
+<td dir="auto">1,57</td>
+<td dir="auto">0,0025</td>
+<td dir="auto">2,4649</td>
+<td dir="auto">0,0785</td>
+<td dir="auto">1,414028</td>
+</tr>
+<tr>
+<td dir="auto">3</td>
+<td dir="auto">40</td>
+<td dir="auto">0,92</td>
+<td dir="auto">0,025</td>
+<td dir="auto">0,92</td>
+<td dir="auto">0,000625</td>
+<td dir="auto">0,8464</td>
+<td dir="auto">0,023</td>
+<td dir="auto">0,923615</td>
+</tr>
+<tr>
+<td dir="auto">4</td>
+<td dir="auto">55</td>
+<td dir="auto">0,7</td>
+<td dir="auto">0,018182</td>
+<td dir="auto">0,7</td>
+<td dir="auto">0,000331</td>
+<td dir="auto">0,49</td>
+<td dir="auto">0,012727</td>
+<td dir="auto">0,789866</td>
+</tr>
+<tr>
+<td dir="auto">5</td>
+<td dir="auto">70</td>
+<td dir="auto">0,84</td>
+<td dir="auto">0,014286</td>
+<td dir="auto">0,84</td>
+<td dir="auto">0,000204</td>
+<td dir="auto">0,7056</td>
+<td dir="auto">0,012</td>
+<td dir="auto">0,713438</td>
+</tr>
+<tr>
+<td dir="auto">6</td>
+<td dir="auto">79</td>
+<td dir="auto">0,77</td>
+<td dir="auto">0,012658</td>
+<td dir="auto">0,77</td>
+<td dir="auto">0,00016</td>
+<td dir="auto">0,5929</td>
+<td dir="auto">0,009747</td>
+<td dir="auto">0,681512</td>
+</tr>
+<tr>
+<td dir="auto">7</td>
+<td dir="auto">88</td>
+<td dir="auto">0,69</td>
+<td dir="auto">0,011364</td>
+<td dir="auto">0,69</td>
+<td dir="auto">0,000129</td>
+<td dir="auto">0,4761</td>
+<td dir="auto">0,007841</td>
+<td dir="auto">0,656117</td>
+</tr>
+<tr>
+<td dir="auto">8</td>
+<td dir="auto">110</td>
+<td dir="auto">0,61</td>
+<td dir="auto">0,009091</td>
+<td dir="auto">0,61</td>
+<td dir="ltr">8,26E-05</td>
+<td dir="auto">0,3721</td>
+<td dir="auto">0,005545</td>
+<td dir="auto">0,611534</td>
+</tr>
+<tr>
+<td dir="auto">9</td>
+<td dir="auto">121</td>
+<td dir="auto">0,57</td>
+<td dir="auto">0,008264</td>
+<td dir="auto">0,57</td>
+<td dir="ltr">6,83E-05</td>
+<td dir="auto">0,3249</td>
+<td dir="auto">0,004711</td>
+<td dir="auto">0,595322</td>
+</tr>
+<tr>
+<td dir="auto">10</td>
+<td dir="auto">130</td>
+<td dir="auto">0,53</td>
+<td dir="auto">0,007692</td>
+<td dir="auto">0,53</td>
+<td dir="ltr">5,92E-05</td>
+<td dir="auto">0,2809</td>
+<td dir="auto">0,004077</td>
+<td dir="auto">0,584098</td>
+</tr>
+<tr>
+<td dir="auto">11</td>
+<td dir="auto">139</td>
+<td dir="auto">0,51</td>
+<td dir="auto">0,007194</td>
+<td dir="auto">0,51</td>
+<td dir="ltr">5,18E-05</td>
+<td dir="auto">0,2601</td>
+<td dir="auto">0,003669</td>
+<td dir="auto">0,574328</td>
+</tr>
+<tr>
+<td dir="auto">12</td>
+<td dir="auto">150</td>
+<td dir="auto">0,5</td>
+<td dir="auto">0,006667</td>
+<td dir="auto">0,5</td>
+<td dir="ltr">4,44E-05</td>
+<td dir="auto">0,25</td>
+<td dir="auto">0,003333</td>
+<td dir="auto">0,563979</td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="ltr"><strong>TOTAL</strong></td>
+<td dir="auto">1015</td>
+<td dir="auto">10,05</td>
+<td dir="auto">0,247321</td>
+<td dir="auto">10,05</td>
+<td dir="auto">0,010173</td>
+<td dir="auto">10,4495</td>
+<td dir="auto">0,306689</td>
+<td dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">Koefisien</th>
+<th dir="auto"></th>
+<th dir="auto"></th>
+<th dir="ltr">Correlation</th>
+<th dir="ltr">Prediksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="ltr">D = 19,61651655<br>C = 0,433201854</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe I</td>
+<td dir="ltr">r = 0,980210922<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,960651715</td>
+<td dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msub><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom><mjx-script style="vertical-align: -0.15em;"><mjx-texatom size="s" texclass="ORD"><mjx-mn class="mjx-n"><mjx-c class="mjx-c31"></mjx-c><mjx-c class="mjx-c30"></mjx-c><mjx-c class="mjx-c30"></mjx-c></mjx-mn></mjx-texatom></mjx-script></mjx-msub></mjx-math></mjx-container></span> = 0,629367019</td>
+</tr>
+<tr>
+<td dir="ltr">B = 19,61651655<br>A = 0,433201854</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe II</td>
+<td dir="ltr">r = 0,980210922<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,960813452</td>
+<td dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-h1"><h1 data-heading="8. Hyperbolic regression" dir="auto" class="heading" id="8._Hyperbolic_regression_0"><span class="heading-collapse-indicator collapse-indicator collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>8. Hyperbolic regression</h1></div><div class="el-p"><p dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi><mjx-mo class="mjx-n" space="4"><mjx-c class="mjx-c3D"></mjx-c></mjx-mo><mjx-mfrac space="4"><mjx-frac><mjx-num><mjx-nstrut></mjx-nstrut><mjx-mi class="mjx-i" size="s"><mjx-c class="mjx-c1D465 TEX-I"></mjx-c></mjx-mi></mjx-num><mjx-dbox><mjx-dtable><mjx-line></mjx-line><mjx-row><mjx-den><mjx-dstrut></mjx-dstrut><mjx-mrow size="s"><mjx-mo class="mjx-n"><mjx-c class="mjx-c28"></mjx-c></mjx-mo><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D434 TEX-I"></mjx-c></mjx-mi><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D465 TEX-I"></mjx-c></mjx-mi><mjx-mo class="mjx-n"><mjx-c class="mjx-c2B"></mjx-c></mjx-mo><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D435 TEX-I"></mjx-c></mjx-mi><mjx-mo class="mjx-n"><mjx-c class="mjx-c29"></mjx-c></mjx-mo></mjx-mrow></mjx-den></mjx-row></mjx-dtable></mjx-dbox></mjx-frac></mjx-mfrac></mjx-math></mjx-container></span></p></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">No</th>
+<th align="center" dir="ltr">x</th>
+<th align="center" dir="ltr">y</th>
+<th align="center" dir="ltr">X = 1/x</th>
+<th align="center" dir="ltr">Y = 1/y</th>
+<th align="center" dir="ltr">X^2</th>
+<th align="center" dir="ltr">Y^2</th>
+<th align="center" dir="ltr">XY</th>
+<th align="center" dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom></mjx-math></mjx-container></span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="auto">1</td>
+<td align="center" dir="auto">13</td>
+<td align="center" dir="auto">1,84</td>
+<td align="center" dir="auto">0,076923</td>
+<td align="center" dir="auto">0,543478</td>
+<td align="center" dir="auto">0,005917</td>
+<td align="center" dir="auto">0,295369</td>
+<td align="center" dir="auto">0,041806</td>
+<td align="center" dir="auto">3,337306</td>
+</tr>
+<tr>
+<td dir="auto">2</td>
+<td align="center" dir="auto">20</td>
+<td align="center" dir="auto">1,57</td>
+<td align="center" dir="auto">0,05</td>
+<td align="center" dir="auto">0,636943</td>
+<td align="center" dir="auto">0,0025</td>
+<td align="center" dir="auto">0,405696</td>
+<td align="center" dir="auto">0,031847</td>
+<td align="center" dir="auto">1,206656</td>
+</tr>
+<tr>
+<td dir="auto">3</td>
+<td align="center" dir="auto">40</td>
+<td align="center" dir="auto">0,92</td>
+<td align="center" dir="auto">0,025</td>
+<td align="center" dir="auto">1,086957</td>
+<td align="center" dir="auto">0,000625</td>
+<td align="center" dir="auto">1,181474</td>
+<td align="center" dir="auto">0,027174</td>
+<td align="center" dir="auto">0,757554</td>
+</tr>
+<tr>
+<td dir="auto">4</td>
+<td align="center" dir="auto">55</td>
+<td align="center" dir="auto">0,7</td>
+<td align="center" dir="auto">0,018182</td>
+<td align="center" dir="auto">1,428571</td>
+<td align="center" dir="auto">0,000331</td>
+<td align="center" dir="auto">2,040816</td>
+<td align="center" dir="auto">0,025974</td>
+<td align="center" dir="auto">0,687744</td>
+</tr>
+<tr>
+<td dir="auto">5</td>
+<td align="center" dir="auto">70</td>
+<td align="center" dir="auto">0,84</td>
+<td align="center" dir="auto">0,014286</td>
+<td align="center" dir="auto">1,190476</td>
+<td align="center" dir="auto">0,000204</td>
+<td align="center" dir="auto">1,417234</td>
+<td align="center" dir="auto">0,017007</td>
+<td align="center" dir="auto">0,65334</td>
+</tr>
+<tr>
+<td dir="auto">6</td>
+<td align="center" dir="auto">79</td>
+<td align="center" dir="auto">0,77</td>
+<td align="center" dir="auto">0,012658</td>
+<td align="center" dir="auto">1,298701</td>
+<td align="center" dir="auto">0,00016</td>
+<td align="center" dir="auto">1,686625</td>
+<td align="center" dir="auto">0,016439</td>
+<td align="center" dir="auto">0,639967</td>
+</tr>
+<tr>
+<td dir="auto">7</td>
+<td align="center" dir="auto">88</td>
+<td align="center" dir="auto">0,69</td>
+<td align="center" dir="auto">0,011364</td>
+<td align="center" dir="auto">1,449275</td>
+<td align="center" dir="auto">0,000129</td>
+<td align="center" dir="auto">2,100399</td>
+<td align="center" dir="auto">0,016469</td>
+<td align="center" dir="auto">0,629715</td>
+</tr>
+<tr>
+<td dir="auto">8</td>
+<td align="center" dir="auto">110</td>
+<td align="center" dir="auto">0,61</td>
+<td align="center" dir="auto">0,009091</td>
+<td align="center" dir="auto">1,639344</td>
+<td align="center" dir="ltr">8,26E-05</td>
+<td align="center" dir="auto">2,68745</td>
+<td align="center" dir="auto">0,014903</td>
+<td align="center" dir="auto">0,612488</td>
+</tr>
+<tr>
+<td dir="auto">9</td>
+<td align="center" dir="auto">121</td>
+<td align="center" dir="auto">0,57</td>
+<td align="center" dir="auto">0,008264</td>
+<td align="center" dir="auto">1,754386</td>
+<td align="center" dir="ltr">6,83E-05</td>
+<td align="center" dir="auto">3,07787</td>
+<td align="center" dir="auto">0,014499</td>
+<td align="center" dir="auto">0,606455</td>
+</tr>
+<tr>
+<td dir="auto">10</td>
+<td align="center" dir="auto">130</td>
+<td align="center" dir="auto">0,53</td>
+<td align="center" dir="auto">0,007692</td>
+<td align="center" dir="auto">1,886792</td>
+<td align="center" dir="ltr">5,92E-05</td>
+<td align="center" dir="auto">3,559986</td>
+<td align="center" dir="auto">0,014514</td>
+<td align="center" dir="auto">0,602348</td>
+</tr>
+<tr>
+<td dir="auto">11</td>
+<td align="center" dir="auto">139</td>
+<td align="center" dir="auto">0,51</td>
+<td align="center" dir="auto">0,007194</td>
+<td align="center" dir="auto">1,960784</td>
+<td align="center" dir="ltr">5,18E-05</td>
+<td align="center" dir="auto">3,844675</td>
+<td align="center" dir="auto">0,014106</td>
+<td align="center" dir="auto">0,598817</td>
+</tr>
+<tr>
+<td dir="auto">12</td>
+<td align="center" dir="auto">150</td>
+<td align="center" dir="auto">0,5</td>
+<td align="center" dir="auto">0,006667</td>
+<td align="center" dir="auto">2</td>
+<td align="center" dir="ltr">4,44E-05</td>
+<td align="center" dir="auto">4</td>
+<td align="center" dir="auto">0,013333</td>
+<td align="center" dir="auto">0,595123</td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+<td align="center" dir="auto"></td>
+</tr>
+<tr>
+<td dir="ltr">TOTAL</td>
+<td align="center" dir="auto">1015</td>
+<td align="center" dir="auto">10,05</td>
+<td align="center" dir="auto">0,247321</td>
+<td align="center" dir="auto">16,87571</td>
+<td align="center" dir="auto">0,010173</td>
+<td align="center" dir="auto">26,29759</td>
+<td align="center" dir="auto">0,248072</td>
+<td align="center" dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">Koefisien</th>
+<th dir="auto"></th>
+<th dir="auto"></th>
+<th dir="ltr">Correlation</th>
+<th dir="ltr">Prediksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="ltr">D = -19,6520592<br>C = 1,811339744</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe I</td>
+<td dir="ltr">r = -0,874137028<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,764115544</td>
+<td dir="auto"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msub><mjx-texatom texclass="ORD"><mjx-mover><mjx-over style="padding-bottom: 0.105em; padding-left: 0.301em; margin-bottom: -0.531em;"><mjx-mo class="mjx-n" style="width: 0px; margin-left: -0.25em;"><mjx-c class="mjx-c5E"></mjx-c></mjx-mo></mjx-over><mjx-base><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D466 TEX-I"></mjx-c></mjx-mi></mjx-base></mjx-mover></mjx-texatom><mjx-script style="vertical-align: -0.15em;"><mjx-texatom size="s" texclass="ORD"><mjx-mn class="mjx-n"><mjx-c class="mjx-c31"></mjx-c><mjx-c class="mjx-c30"></mjx-c><mjx-c class="mjx-c30"></mjx-c></mjx-mn></mjx-texatom></mjx-script></mjx-msub></mjx-math></mjx-container></span> = 0,619264392</td>
+</tr>
+<tr>
+<td dir="ltr">B = -19,6520592<br>A = 1,811339744</td>
+<td dir="auto"></td>
+<td dir="ltr">Tipe II</td>
+<td dir="ltr">r = 0,858878256<br><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> = 0,737671859</td>
+<td dir="auto"></td>
+</tr>
+</tbody>
+</table></div><div class="el-div"><div style="display:flex; justify-content:space-between; color:red">
+	<div>
+		2472008<br>
+		Christian Anthony Hermawan
+	</div>	
+	<div>
+		PR Case 12<br>
+		Statistika (A)
+	</div>
+	<div>
+		Hal 06<br>
+		31 Mei 2026
+	</div>
+</div></div><div class="el-hr"><hr></div><div class="el-h1"><h1 data-heading="Menentukan Regresi yang paling akurat" dir="auto" class="heading" id="Menentukan_Regresi_yang_paling_akurat_0"><span class="heading-collapse-indicator collapse-indicator collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Menentukan Regresi yang paling akurat</h1></div><div class="el-p"><p dir="auto">Gunakan tabel perbandingan:</p></div><div class="el-table" dir="ltr" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="ltr">Regresi</th>
+<th align="center" dir="ltr"><span class="math math-inline is-loaded"><mjx-container class="MathJax" jax="CHTML"><mjx-math class="MJX-TEX"><mjx-msup><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D45F TEX-I"></mjx-c></mjx-mi><mjx-script style="vertical-align: 0.363em;"><mjx-mn class="mjx-n" size="s"><mjx-c class="mjx-c32"></mjx-c></mjx-mn></mjx-script></mjx-msup></mjx-math></mjx-container></span> Tipe II</th>
+<th align="center" dir="ltr">Hasil Prediksi<br>x=100</th>
+<th align="center" dir="ltr">Grafik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="ltr">Linear regression</td>
+<td align="center" dir="auto">0,735846</td>
+<td align="center" dir="auto">0,714999</td>
+<td align="center" dir="auto"><span alt="Pasted image 20260531000843.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531000843.png" class="internal-embed media-embed image-embed is-loaded" target="_self" style="width: 200px; max-width: 100%;"><img alt="Pasted image 20260531000843.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531000843.png" target="_self" style="width: 200px; max-width: 100%;"></span></td>
+</tr>
+<tr>
+<td dir="ltr">Exponential (e) regression</td>
+<td align="center" dir="auto">0,838804664</td>
+<td align="center" dir="auto">0,670163269</td>
+<td align="center" dir="auto"><span alt="Pasted image 20260531185806.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185806.png" class="internal-embed media-embed image-embed is-loaded" target="_self" style="width: 200px; max-width: 100%;"><img alt="Pasted image 20260531185806.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185806.png" target="_self" style="width: 200px; max-width: 100%;"></span></td>
+</tr>
+<tr>
+<td dir="ltr">Exponential (2) regression</td>
+<td align="center" dir="auto">0,838804664</td>
+<td align="center" dir="auto">0,670163269</td>
+<td align="center" dir="auto"><span alt="Pasted image 20260531185821.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185821.png" class="internal-embed media-embed image-embed is-loaded" target="_self" style="width: 200px; max-width: 100%;"><img alt="Pasted image 20260531185821.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185821.png" target="_self" style="width: 200px; max-width: 100%;"></span></td>
+</tr>
+<tr>
+<td dir="ltr">Exponential (AB) regression</td>
+<td align="center" dir="auto">0,838804664</td>
+<td align="center" dir="auto">0,670163269</td>
+<td align="center" dir="auto"><span alt="Pasted image 20260531185845.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185845.png" class="internal-embed media-embed image-embed is-loaded" target="_self" style="width: 200px; max-width: 100%;"><img alt="Pasted image 20260531185845.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185845.png" target="_self" style="width: 200px; max-width: 100%;"></span></td>
+</tr>
+<tr>
+<td dir="ltr">Logarithmic regression</td>
+<td align="center" dir="auto">0,932030937</td>
+<td align="center" dir="auto">0,634706684</td>
+<td align="center" dir="auto"><span alt="Pasted image 20260531185859.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185859.png" class="internal-embed media-embed image-embed is-loaded" target="_self" style="width: 200px; max-width: 100%;"><img alt="Pasted image 20260531185859.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185859.png" target="_self" style="width: 200px; max-width: 100%;"></span></td>
+</tr>
+<tr>
+<td dir="ltr"><mark>Power regression</mark></td>
+<td align="center" dir="auto"><mark>0,972120921</mark></td>
+<td align="center" dir="auto"><mark>0,62324958</mark></td>
+<td align="center" dir="auto"><span alt="Pasted image 20260531185917.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185917.png" class="internal-embed media-embed image-embed is-loaded" target="_self" style="width: 200px; max-width: 100%;"><img alt="Pasted image 20260531185917.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185917.png" target="_self" style="width: 200px; max-width: 100%;"></span></td>
+</tr>
+<tr>
+<td dir="ltr">Inverse regression</td>
+<td align="center" dir="auto">0,960813452</td>
+<td align="center" dir="auto">0,629367019</td>
+<td align="center" dir="auto"><span alt="Pasted image 20260531185933.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185933.png" class="internal-embed media-embed image-embed is-loaded" target="_self" style="width: 200px; max-width: 100%;"><img alt="Pasted image 20260531185933.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185933.png" target="_self" style="width: 200px; max-width: 100%;"></span></td>
+</tr>
+<tr>
+<td dir="ltr">Hyperbolic regression</td>
+<td align="center" dir="auto">0,737671859</td>
+<td align="center" dir="auto">0,619264392</td>
+<td align="center" dir="auto"><span alt="Pasted image 20260531185947.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185947.png" class="internal-embed media-embed image-embed is-loaded" target="_self" style="width: 200px; max-width: 100%;"><img alt="Pasted image 20260531185947.png" src="semester-4/statistika/homeworks/case-12/pasted-image-20260531185947.png" target="_self" style="width: 200px; max-width: 100%;"></span></td>
+</tr>
+</tbody>
+</table></div><div class="el-p"><p dir="auto">Dengan demikian, dapat disimpulkan bahwa regresi yang paling akurat untuk data ini adalah <strong>Power regression</strong></p></div><div class="el-p"><p dir="auto"></p></div><div class="footer"><div class="data-bar"></div></div></div></div></div><div id="right-content" class="leaf" style="--sidebar-width: var(--sidebar-width-right);"></div></div></div></body></html>
